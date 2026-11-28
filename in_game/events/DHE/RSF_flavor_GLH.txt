@@ -61,11 +61,11 @@ RSF_flavor_glh.1000 = {
 				every_pop = {
 					add_pop_size = {
 						value = pop_size
-						multiply = -0.25
+						multiply = -0.3
 					}
 				}
 			}
-		}									# RSF note: Simulate Temur destruction
+		}
 		area:kalmykia_area = {
 			every_location_in_area = {
 				change_development = development_severe_penalty
@@ -73,7 +73,19 @@ RSF_flavor_glh.1000 = {
 				every_pop = {
 					add_pop_size = {
 						value = pop_size
-						multiply = -0.15
+						multiply = -0.3
+					}
+				}
+			}
+		}
+		province_definition:beljamen_province = {
+			every_location_in_province_definition = {
+				change_development = development_extreme_penalty
+				change_prosperity = prosperity_extreme_penalty
+				every_pop = {
+					add_pop_size = {
+						value = pop_size
+						multiply = -0.3
 					}
 				}
 			}

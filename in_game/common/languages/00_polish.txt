@@ -13,7 +13,7 @@
 		name_stanislav
 		name_thomas
 		name_vladislav
-		name_wojciech		
+		name_wojciech
 	}
     
 	male_names = {

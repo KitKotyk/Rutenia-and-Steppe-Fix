@@ -43154,12 +43154,13 @@ countries = {
 			samogitian
 			sudovian
 			curonian
+			polatskian_culture
+			polesian_culture
 		}
 
 		tolerated_cultures = {
-			polesian_culture
-			polatskian_culture
 			cuman_culture
+			mazovian
 		}
 
 		capital = vilnius

@@ -404,6 +404,8 @@ ruthenian_language = {
 			patronym_suffix_son = "patronym_suffix_ukrainian_son"
 			patronym_suffix_daughter = "patronym_suffix_ukrainian_daughter"	
 			location_suffix = "location_suffix_ukrainian"
+
+			require_genitive_location_names = yes			# RSF added
 		}
 	}
 }
