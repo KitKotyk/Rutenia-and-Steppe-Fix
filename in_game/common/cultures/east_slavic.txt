@@ -328,6 +328,8 @@ polesian_culture = {
 		crimean = negative
 		mishar = negative
 		mongolian_culture = enemy
+		aukstaitian = positive
+		samogitian = positive
 	}
 
 	culture_groups = {

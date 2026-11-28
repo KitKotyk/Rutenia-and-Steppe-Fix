@@ -21973,9 +21973,9 @@ yundin = {
 }
 ust_tsimla = {
 	define_pop = {	type = clergy	size = 0.017	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 3.669	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 1.799	culture = crimean	religion = tengri }
-	define_pop = {	type = tribesmen	size = 2.207	culture = crimean	religion = tengri }
+	define_pop = {	type = peasants	size = 3.069	culture = crimean	religion = sunni }
+	define_pop = {	type = peasants	size = 1.099	culture = crimean	religion = tengri }
+	define_pop = {	type = tribesmen	size = 2.007	culture = crimean	religion = tengri }
 }
 konstantinovsk = {
 	define_pop = {	type = clergy	size = 0.014	culture = crimean	religion = sunni }
@@ -21992,8 +21992,8 @@ tatsinskaya = {
 tormosin = {
 	define_pop = {	type = clergy	size = 0.016	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 0.969	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 3.677	culture = crimean	religion = tengri }
-	define_pop = {	type = tribesmen	size = 3.207	culture = crimean	religion = tengri }
+	define_pop = {	type = peasants	size = 3.077	culture = crimean	religion = tengri }
+	define_pop = {	type = tribesmen	size = 2.207	culture = crimean	religion = tengri }
 }
 luhansk = {
 	define_pop = {	type = clergy	size = 0.002	culture = crimean	religion = sunni }
@@ -22236,9 +22236,9 @@ zenzevatka = {
 }
 nagavskaya = {
 	define_pop = {	type = clergy	size = 0.032	culture = astrakhani	religion = sunni }
-	define_pop = {	type = peasants	size = 2.269	culture = astrakhani	religion = sunni }
-	define_pop = {	type = peasants	size = 3.329	culture = astrakhani	religion = tengri }
-	define_pop = {	type = tribesmen	size = 2.507	culture = astrakhani	religion = tengri }
+	define_pop = {	type = peasants	size = 2.069	culture = astrakhani	religion = sunni }
+	define_pop = {	type = peasants	size = 2.029	culture = astrakhani	religion = tengri }
+	define_pop = {	type = tribesmen	size = 2.007	culture = astrakhani	religion = tengri }
 }
 aksay = {
 	define_pop = {	type = clergy	size = 0.042	culture = astrakhani	religion = sunni }
@@ -22296,9 +22296,9 @@ kamyshin = {
 }
 goly_karamysh = {
 	define_pop = {	type = clergy	size = 0.032	culture = mishar	religion = sunni }
-	define_pop = {	type = peasants	size = 7.269	culture = mishar	religion = sunni }
-	define_pop = {	type = peasants	size = 3.329	culture = mishar	religion = tengri }
-	define_pop = {	type = tribesmen	size = 2.507	culture = mishar	religion = tengri }
+	define_pop = {	type = peasants	size = 5.069	culture = mishar	religion = sunni }
+	define_pop = {	type = peasants	size = 2.329	culture = mishar	religion = tengri }
+	define_pop = {	type = tribesmen	size = 1.507	culture = mishar	religion = tengri }
 }
 astrakhan = {
 	define_pop = {	type = nobles	size = 0.010	culture = astrakhani	religion = sunni }

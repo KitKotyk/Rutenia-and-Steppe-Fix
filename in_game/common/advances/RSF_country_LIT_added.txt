@@ -10,7 +10,7 @@ tolerant_rule_advance = { 				# Lithuanian need some real starting buff
 		has_or_had_tag = LIT
 	}
 
-	cultures_capacity = 2
+	cultures_capacity = 3
 	global_estate_target_satisfaction = medium_permanent_target_satisfaction
 	subject_loyalty = 5
 }
