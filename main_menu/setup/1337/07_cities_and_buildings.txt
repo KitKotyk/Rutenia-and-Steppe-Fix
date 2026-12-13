@@ -1381,6 +1381,7 @@ building_manager = {
 	hanseatic_kontor = { tag = HSA level = 1 location = tartu }
 	hanseatic_kontor = { tag = HSA level = 1 location = london }
 	hanseatic_kontor = { tag = HSA level = 1 location = novgorod }
+	hanseatic_kontor = { tag = HSA level = 1 location = bergen }
 	hanseatic_kontor = { tag = HSA level = 1 location = torun }
 
 	#Hanseatic Shipwrights

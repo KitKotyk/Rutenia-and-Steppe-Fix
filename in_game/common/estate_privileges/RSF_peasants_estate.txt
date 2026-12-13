@@ -16,8 +16,7 @@ ruthenian_starostas = {
 	country_modifier = {
 		peasants_estate_target_satisfaction = medium_privilege_target_satisfaction
 		global_peasants_estate_power = 1
-		expand_rgo_farming_cost_modifier = -0.1
-		rural_migration_attraction = 0.25
+		expand_rgo_farming_cost_modifier = -0.2
 		monthly_towards_plutocracy = societal_value_minor_monthly_move
 	}
 }

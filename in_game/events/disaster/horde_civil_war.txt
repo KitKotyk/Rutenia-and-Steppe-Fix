@@ -169,7 +169,13 @@ scripted_effect horde_break_fiefdom_or_kill_ruler = {
 	if = {
 		limit = {
 			# Do not execute a target who is a victorious pretender who has already ascended the throne
-			NOT = { $killer$ ?= $target$ }
+			exists = $target$
+			$target$ = { is_alive = yes }
+			trigger_if = {
+				limit = { exists = $killer$ }
+				$killer$ = { is_alive = yes }
+				$target$ != $killer$
+			}
 		}
 		if = {
 			limit = {
@@ -181,10 +187,19 @@ scripted_effect horde_break_fiefdom_or_kill_ruler = {
 					}
 				}
 			}
+			if = {
+				limit = { exists = $killer$ }
 			kill_character = {
 				target = $target$
 				reason = $reason$
 				killer = $killer$
+				}
+			}
+			else = {
+				kill_character = {
+					target = $target$
+					reason = $reason$
+				}
 			}
 		}
 		else = {
@@ -654,7 +669,7 @@ horde_civil_war.8 = {
 	trigger = {
 		not = { exists = union }
 		trigger_if = {
-			limit = { is_subject = yes }
+			limit = { is_subject = yes has_ruler = yes }
 			overlord.ruler ?= {
 				this != root.ruler
 			}

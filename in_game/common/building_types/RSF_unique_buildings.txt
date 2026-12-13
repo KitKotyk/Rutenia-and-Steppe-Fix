@@ -41,10 +41,11 @@ kyiv_pech_lavra = {
 	
 	modifier = {
 		local_clergy_estate_power = 1.0
+		local_clergy_max_literacy = 25
 		local_clergy_food_consumption = 0.5
 		local_cultural_tradition = 5
 		local_cultural_influence = 5
-		local_institution_growth_modifier = 0.2
+		local_institution_growth_modifier = 1
 		monthly_towards_spiritualist = societal_value_minor_monthly_move
 	}
 
@@ -57,11 +58,12 @@ steppe_outpost = {
 	audio_tier = 2
 	is_special = yes
 	is_foreign = no
+	max_levels = 1
 	pop_type = tribesmen
 	max_levels = rural_building_cap
 	
 	employment_size = tiny_rural_peasant_enhance_employment
-	category = consumer_goods_category
+	category = rgo_enhancement_category
 	
 	rural_settlement = yes
 	build_time = rural_build_time
@@ -109,8 +111,8 @@ steppe_outpost = {
 
 	modifier = {
 		local_merchant_capacity = 0.1
-		local_raw_material_output = 0.2
-		local_migration_attraction = 0.2
+		local_raw_material_output = 0.1
+		local_migration_attraction = 0.1
 		local_cossacks_estate_power = 0.25
 	}
 }
