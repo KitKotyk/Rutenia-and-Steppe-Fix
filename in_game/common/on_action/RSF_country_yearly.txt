@@ -1,0 +1,7 @@
+﻿yearly_country_pulse = {
+	random_events =
+	{
+		#Generic Ukrainian Culture Events
+		10 = culture_ukrainian.1		# Wandering Kobzar
+	}
+}

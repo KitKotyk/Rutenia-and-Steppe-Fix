@@ -18,7 +18,7 @@
 ############################
 ambush_tactics_advance = {
 	age = age_4_reformation
-	requires = confessional_court
+	requires = assault_ability_reformation
 	icon = ruthenian_state_advance
 
 	potential = {
@@ -36,7 +36,7 @@ ambush_tactics_advance = {
 
 cossacks_serf_autonomy = {
 	age = age_4_reformation
-	requires = pop_promotion_speed_age_4
+	requires = construction_speed_reformation
 
 	potential = {
 		OR = {
@@ -76,7 +76,7 @@ dnieper_secured_advance = {
 
 cossacks_escaped_serfs = {
 	age = age_5_absolutism
-	requires = army_doctrine_law_advance
+	requires = military_revolution_advance
 
 	potential = {
 		OR = {
@@ -85,6 +85,7 @@ cossacks_escaped_serfs = {
 		}
 	}
 
+	global_manpower_modifier = 0.05
 	army_reinforce_efficiency = 0.1
 
 	content_priority = 500
@@ -96,7 +97,7 @@ cossacks_escaped_serfs = {
 ############################
 orlyk_constitution_advance = {
 	age = age_6_revolutions
-	requires = separation_of_powers
+	requires = enlightenment_advance
 	icon = the_constitution
 
 	potential = {
@@ -106,6 +107,7 @@ orlyk_constitution_advance = {
 		}
 	}
 
+	pop_join_rebel_threshold = -0.1
 	unlock_government_reform = orlyk_constitution_reform
 
 	content_priority = 700
@@ -114,7 +116,7 @@ orlyk_constitution_advance = {
 
 zaporozhian_army_advance = {
 	age = age_6_revolutions
-	requires = enlightened_court
+	requires = levee_en_masse_advance
 	icon = cossacks_recruitment
 	
 	potential = {
@@ -124,7 +126,7 @@ zaporozhian_army_advance = {
 		}
 	}
 
-	army_maintenance_efficiency = 0.1
+	army_maintenance_efficiency = 0.15
 
 	content_priority = 700
 	ai_weight = { add = 10 }

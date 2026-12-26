@@ -22,7 +22,8 @@ northern_jerusalem = { 					# Rus baptism and Orthodox centre
 		has_or_had_tag = KIE
 	}
 
-	monthly_religious_influence = 0.05
+	tolerance_own = 1
+	monthly_religious_influence = 0.1
 }
 
 rich_soil = { 							# Rich soil, effective expand farming
@@ -41,7 +42,7 @@ rich_soil = { 							# Rich soil, effective expand farming
 
 from_the_ashes = { 						# Rebuilding after the Mongol invasion
 	age = age_3_discovery
-	requires = crown_power_advance_discovery
+	requires = construction_speed_discovery
 	icon = city_building_advance
 
 	potential = {

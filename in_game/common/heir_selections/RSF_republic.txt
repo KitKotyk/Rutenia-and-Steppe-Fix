@@ -1,0 +1,20 @@
+﻿
+TRY_REPLACE:veche_selection = {
+	#allow_female = yes
+	use_election = no
+	can_have_heir = no
+	term_duration = 0	#0 = until ruler death
+	max_possible_candidates = 0
+	show_candidates = no
+	potential = {
+		has_advance = veche_advance
+		government_type = government_type:republic		# RSF added only for rep since the advance was changed
+	}
+
+	calc = {
+		add = {
+			desc = "VECHE_HAS_NO_HEIR"
+			value = -1
+		}
+	}
+}

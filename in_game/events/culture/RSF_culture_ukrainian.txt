@@ -1,0 +1,43 @@
+﻿namespace = culture_ukrainian
+
+# Wandering Kobzar
+culture_ukrainian.1 = {
+	type = country_event
+	title = culture_ukrainian.1.title
+	desc = culture_ukrainian.1.desc
+	outcome = neutral
+
+	trigger = {
+		culture = { has_culture_group = culture_group:ukrainian_group }
+		current_age_or_later = {
+			age = age_3_discovery
+		}
+		stability <= 50
+		# NOT = { has_variable = kobzar_cooldown }
+	}
+
+	
+	image = "gfx/interface/illustrations/RSF_events/culture_ukrainian_1_wandering_kobzar.dds"
+
+	illustration_tags = {
+        10 = happy
+        10 = exterior
+    }
+ 
+	# immediate = {
+	# 	set_variable = { name = kobzar_cooldown years = 50 }
+	# }
+
+	option = {
+		name = culture_ukrainian.1.a
+
+		add_stability = stability_mild_bonus
+	}
+
+	option = {
+		name = culture_ukrainian.1.b
+		
+		add_prestige = prestige_weak_bonus
+		add_legitimacy = legitimacy_mild_bonus
+	}
+}

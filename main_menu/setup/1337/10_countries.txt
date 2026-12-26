@@ -2127,11 +2127,11 @@ countries = {
 
 		accepted_cultures = {
 			pomor
+			muscovite
 		}
 
 		tolerated_cultures = {
 			ingrian
-			muscovite
 			karelian
 			vepsian
 			bjarmian
@@ -2193,9 +2193,13 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			muscovite
+		}
+
+		tolerated_cultures = {
 			vepsian
+			merya_culture
 		}
 
 		capital = beloozero
@@ -2222,7 +2226,7 @@ countries = {
 			ruler_term = { character = yar_vasili_davidovich_rurikovich start_date = 1321.1.1 regnal_number = 1 }
 		}
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			merya_culture
 		}
 
@@ -2271,9 +2275,13 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			novgorodian
 			merya_culture
+		}
+
+		tolerated_cultures = {
+
 		}
 
 		capital = rostov
@@ -2300,6 +2308,10 @@ countries = {
 		}
 
 		liturgical_language = church_slavonic_language
+
+		accepted_cultures = {
+			novgorodian
+		}
 
 		capital = tver
 		include = "russian_principality_no_coast"
@@ -2429,8 +2441,12 @@ countries = {
 			ruler_term = { character = glm_ivan_fyodorovich_rurikovich start_date = 1334.1.1 regnal_number = 1 }
 		}
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			merya_culture
+		}
+
+		tolerated_cultures = {
+			mari_culture
 		}
 
 		liturgical_language = church_slavonic_language
@@ -2489,8 +2505,9 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			muscovite
+			verkhovian
 		}
 
 		capital = vyazma
@@ -2635,6 +2652,8 @@ countries = {
 			ruthenian
 			polesian_culture
 			smolenskian_culture
+			verkhovian
+			cossack_culture
 		}
 
 		capital = chernihiv
@@ -2665,6 +2684,7 @@ countries = {
 
 		accepted_cultures = {
 			ruthenian
+			smolenskian_culture
 		}
 
 		dynasty = rurikovich_dynasty
@@ -2698,6 +2718,7 @@ countries = {
 
 		accepted_cultures = {
 			ruthenian
+			verkhovian
 		}
 
 		dynasty = rurikovich_dynasty
@@ -2727,6 +2748,11 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
+		accepted_cultures = {
+			ruthenian
+			verkhovian
+		}
+
 		dynasty = rurikovich_dynasty
 		capital = rylsk
 		include = "expl_northern_europe"
@@ -2755,8 +2781,10 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			muscovite
+			ryazanian
+			severian
 		}
 
 		capital = novosil
@@ -2787,6 +2815,9 @@ countries = {
 
 		accepted_cultures = {
 			smolenskian_culture
+			muscovite
+			ryazanian
+			severian
 		}
 
 		capital = karachev
@@ -2812,6 +2843,13 @@ countries = {
 		}
 		#
 		liturgical_language = church_slavonic_language
+
+		accepted_cultures = {
+			smolenskian_culture
+			muscovite
+			ryazanian
+			severian
+		}
 
 		capital = kozelsk
 		include = "russian_principality_no_coast"
@@ -2840,6 +2878,7 @@ countries = {
 
 		accepted_cultures = {
 			muscovite
+			ryazanian
 		}
 
 		capital = tarusa
@@ -2896,8 +2935,13 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
+		accepted_cultures = {
+			verkhovian
+			muscovite
+		}
+
 		tolerated_cultures = {
-			mishar
+			meschera_culture
 		}
 
 		capital = ryazan
@@ -2962,6 +3006,10 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
+		accepted_cultures = {
+			merya_culture
+		}
+
 		capital = starodub_on_the_klyazma
 		include = "russian_principality_no_coast"
 		include = "expl_novgorod"
@@ -2988,9 +3036,13 @@ countries = {
 			ruler_term = { character = mos_ivan_i_danilovich_kalita_rurikovich start_date = 1325.11.21 regnal_number = 1 }
 		}
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			merya_culture
+		}
+
+		tolerated_cultures = {
 			meschera_culture
+			erzya_culture
 		}
 
 		liturgical_language = church_slavonic_language
@@ -3052,8 +3104,12 @@ countries = {
 			ruler_term = { character = mos_ivan_i_danilovich_kalita_rurikovich start_date = 1325.11.21 regnal_number = 1 }
 		}
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			merya_culture
+		}
+
+		tolerated_cultures = {
+			meschera_culture
 		}
 
 		liturgical_language = church_slavonic_language
@@ -3200,11 +3256,14 @@ countries = {
 		}
 
 		accepted_cultures = {	
-			ryazanian					
+			ryazanian
+			verkhovian
+			merya_culture
+			smolenskian_culture
 		}
 
 		tolerated_cultures = {
-			merya_culture
+			
 		}
 
 		liturgical_language = church_slavonic_language
@@ -3326,6 +3385,10 @@ countries = {
 		}
 
 		liturgical_language = church_slavonic_language
+
+		accepted_cultures = {
+			merya_culture
+		}
 
 		capital = uglich
 		include = "russian_principality_no_coast"
@@ -3464,7 +3527,7 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			polatskian_culture
 		}
 
@@ -3552,6 +3615,7 @@ countries = {
 
 		tolerated_cultures = {
 			muscovite
+			mari_culture
 			udmurt
 			komi
 		}
@@ -3584,8 +3648,15 @@ countries = {
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
-		tolerated_cultures = {
+		
+		accepted_cultures = {
 			udmurt
+			besermyan
+		}
+
+		tolerated_cultures = {
+			mari_culture
+			chiyalik_culture
 		}
 
 		dynasty = rurikovich_dynasty
@@ -12583,7 +12654,14 @@ countries = {
 		dynasty = venier_dynasty
 		dynasty = celsi_dynasty
 
-		tolerated_cultures = { dalmatian }
+		accepted_cultures = {
+			dalmatian
+		}
+
+		tolerated_cultures = {
+			greek_culture
+			istroromanian
+		}
 
 
 		variables = {
@@ -14237,6 +14315,10 @@ countries = {
 				name_andrew = 2
 				name_charles = 1
 			}
+		}
+
+		accepted_cultures = {
+			bosnian
 		}
 
 		tolerated_cultures = {
@@ -42680,7 +42762,7 @@ countries = {
 			}
 		}
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			mazovian
 		}
 
@@ -42850,6 +42932,7 @@ countries = {
 
 		tolerated_cultures = {
 			low_franconian
+			ashkenazi
 		}
 
 		country_rank = rank_duchy
@@ -42908,7 +42991,7 @@ countries = {
 
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
-		include = "ruthenian_principality_no_coast"
+		# include = "ruthenian_principality_no_coast"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -42974,19 +43057,80 @@ countries = {
 			ruler_term = {	character = vol_yuri_i_rurikovich start_date = 1301.1.1 end_date = 1308.1.1 regnal_number = 1	}
 			ruler_term = {	character = vol_andrii_rurikovich start_date = 1308.1.1 end_date = 1323.1.1 regnal_number = 1	}
 			ruler_term = {	character = vol_boleslaw_jerzy_ii_piast start_date = 1323.1.1 regnal_number = 2	regnal_name = name_george }
+   
+			centralization_vs_decentralization = 80
+    		aristocracy_vs_plutocracy = -90
+   	 		serfdom_vs_free_subjects = -80
+			traditionalist_vs_innovative = -75
+			spiritualist_vs_humanist = -70
+			mercantilism_vs_free_trade = -20
+			offensive_vs_defensive = 85
+			land_vs_naval = -95
+			quality_vs_quantity = 50
+			belligerent_vs_conciliatory = 80
+			capital_economy_vs_traditional_economy = 95
+			individualism_vs_communalism = 60
+			outward_vs_inward = 70
+
+			parliament = {
+				parliament_type = estate_parliament
+			}
 
 			reforms = {
+				kingdom_of_rus_reform
 				diplomatic_traditions
 			}
 
-			privilege = {
+			privilege = {				
+				# Nobles
+				auxilium_et_consilium
+				obrok_privilege
+				nobles_land_rights
+				noble_serfdom_rights
+				noble_marriage_rights
+				noble_fortification_licenses
+				noble_private_armies_privilege
+				kormlenije
+				salt_mining_privilege
+
+				# Clergy
+				reduced_from_military_obligations
+				clergy_powerful_dioceses
+				clergy_strengthen_faith
+				clergy_literacy_rights
+
 				#Burghers
+				market_fairs
+				formal_guilds
+				building_roads_rights
+				building_rights
+
 				novi_fori
 				building_rights
+
+				# Commoners
+				allow_hunting
+				no_labor_sunday
+				peasants_fewer_levies
+				ruthenian_starostas
 			}
 			
 			laws = {
-				distribution_of_power_law = dop_favor_the_ruler
+				feudal_de_jure_law = by_tradition
+				medieval_levy_law = peasant_levies
+				royal_court_customs_law = aristocratic_court_policy
+				patriarchate_law = separated_patriarchate_policy
+				censorship = limited_censorship
+				education_masses_law = uneducated_masses_education
+				administrative_system = feudal_administration
+				cultural_traditions_law = martial_society
+				marriage_law = monogamous_marriage
+				heir_religion_law = heir_same_religion
+				legal_code_law = russkaya_pravda_policy
+				distribution_of_power_law = dop_traditional_distribution_of_power
+				immigration_law = open_borders_law
+				mining_law = nobles_mining_law
+				coin_laws = gold_and_silver_coins
 			}
 		}
 
@@ -42995,12 +43139,16 @@ countries = {
 		accepted_cultures = {
 			ruthenian
 			volhynian_culture
+			polesian_culture
 			rusyn_culture
+			cossack_culture
 		}
 
 		tolerated_cultures = {
 			armenian_culture						
 			german_carpathian
+			ashkenazi
+			moldovan
 		}
 
 		capital = lviv
@@ -43025,7 +43173,7 @@ countries = {
 
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
-		include = "ruthenian_principality_no_coast"
+		# include = "ruthenian_principality_no_coast"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -43052,18 +43200,78 @@ countries = {
 			ruler_term = {	character = vol_andrii_rurikovich start_date = 1308.1.1 end_date = 1323.1.1 regnal_number = 1	}
 			ruler_term = {	character = vol_boleslaw_jerzy_ii_piast start_date = 1323.1.1 regnal_number = 2	regnal_name = name_george }
 
+			centralization_vs_decentralization = 80
+    		aristocracy_vs_plutocracy = -90
+   	 		serfdom_vs_free_subjects = -80
+			traditionalist_vs_innovative = -75
+			spiritualist_vs_humanist = -70
+			mercantilism_vs_free_trade = -20
+			offensive_vs_defensive = 85
+			land_vs_naval = -95
+			quality_vs_quantity = 50
+			belligerent_vs_conciliatory = 80
+			capital_economy_vs_traditional_economy = 95
+			individualism_vs_communalism = 60
+			outward_vs_inward = 70
+
+			parliament = {
+				parliament_type = estate_parliament
+			}
+
 			reforms = {
+				kingdom_of_rus_reform
 				diplomatic_traditions
 			}
 
-			privilege = {
+			privilege = {				
+				# Nobles
+				auxilium_et_consilium
+				obrok_privilege
+				nobles_land_rights
+				noble_serfdom_rights
+				noble_marriage_rights
+				noble_fortification_licenses
+				noble_private_armies_privilege
+				kormlenije
+
+				# Clergy
+				reduced_from_military_obligations
+				clergy_powerful_dioceses
+				clergy_strengthen_faith
+				clergy_literacy_rights
+
 				#Burghers
+				market_fairs
+				formal_guilds
+				building_roads_rights
+				building_rights
+
 				novi_fori
 				building_rights
+
+				# Commoners
+				allow_hunting
+				no_labor_sunday
+				peasants_fewer_levies
+				ruthenian_starostas
 			}
 			
 			laws = {
-				distribution_of_power_law = dop_favor_the_ruler
+				feudal_de_jure_law = by_tradition
+				medieval_levy_law = peasant_levies
+				royal_court_customs_law = aristocratic_court_policy
+				patriarchate_law = separated_patriarchate_policy
+				censorship = limited_censorship
+				education_masses_law = uneducated_masses_education
+				administrative_system = feudal_administration
+				cultural_traditions_law = martial_society
+				marriage_law = monogamous_marriage
+				heir_religion_law = heir_same_religion
+				legal_code_law = russkaya_pravda_policy
+				distribution_of_power_law = dop_traditional_distribution_of_power
+				immigration_law = open_borders_law
+				mining_law = nobles_mining_law
+				coin_laws = gold_and_silver_coins
 			}
 		}
 
@@ -43073,10 +43281,13 @@ countries = {
 			ruthenian
 			halychian_culture
 			polesian_culture
+			rusyn_culture
+			cossack_culture
 		}
 		
 		tolerated_cultures = {			
-			armenian_culture			
+			armenian_culture
+			ashkenazi
 		}
 
 		capital = volodymyr
@@ -43170,7 +43381,7 @@ countries = {
 		country_rank = rank_duchy
 		#Setup to accurately portray the starting situation
 		currency_data = {
-			war_exhaustion = 2
+			war_exhaustion = 1
 		}
 	}
 
@@ -43311,7 +43522,7 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			novgorodian
 		}
 
@@ -43348,8 +43559,9 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
+		accepted_cultures = {
 			aukstaitian
+			sudovian
 		}
 
 		capital = novogrudok
@@ -43417,6 +43629,11 @@ countries = {
 		}
 
 		liturgical_language = church_slavonic_language
+
+		accepted_cultures = {
+			ruthenian
+			volhynian_culture
+		}
 
 		capital = drutsk
 		dynasty = drutsky_dynasty
@@ -43497,6 +43714,11 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
+		accepted_cultures = {
+			ruthenian
+			volhynian_culture
+		}
+
 		capital = pinsk
 		dynasty = gediminid_dynasty
 		country_rank = rank_duchy
@@ -43564,6 +43786,11 @@ countries = {
 			reforms = {
 				agricultural_cultivation
 			}
+		}
+
+		accepted_cultures = {
+			ruthenian
+			volhynian_culture
 		}
 
 		liturgical_language = church_slavonic_language
@@ -43671,8 +43898,9 @@ countries = {
 
 		liturgical_language = church_slavonic_language
 
-		tolerated_cultures = {
-			severian
+		accepted_cultures = {
+			smolenskian_culture
+			novgorodian
 		}
 
 		capital = vitebsk
@@ -43900,6 +44128,7 @@ countries = {
 
 		tolerated_cultures = {			
 			armenian_culture
+			ashkenazi
 		}
 
 		currency_data = {

@@ -97,10 +97,10 @@ ruthenian = { #KIE
 	tags = { ukrainian_gfx ruthenian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
  
 	opinions = {
-		severian = positive
+		severian = kindred
 		polesian_culture = kindred
-		halychian_culture = positive
-		volhynian_culture = positive
+		halychian_culture = kindred
+		volhynian_culture = kindred
 		rusyn_culture = positive
 		polatskian_culture = positive
 		smolenskian_culture = positive
@@ -109,6 +109,7 @@ ruthenian = { #KIE
 		mishar = enemy
 		astrakhani = negative
 		mongolian_culture = enemy
+		armenian_culture = positive
 	}
 
 	culture_groups = {
@@ -261,7 +262,7 @@ volhynian_culture = {
 	tags = { ukrainian_gfx ruthenian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
  
 	opinions = {
-		ruthenian = positive
+		ruthenian = kindred
 		severian = positive
 		polesian_culture = kindred
 		halychian_culture = kindred
@@ -273,6 +274,7 @@ volhynian_culture = {
 		mishar = negative
 		astrakhani = negative
 		mongolian_culture = enemy
+		armenian_culture = positive
 	}
 
 	culture_groups = {
@@ -290,7 +292,7 @@ halychian_culture = {
 	tags = { ukrainian_gfx ruthenian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
  
 	opinions = {
-		ruthenian = positive
+		ruthenian = kindred
 		severian = positive
 		polesian_culture = positive
 		volhynian_culture = kindred
@@ -301,6 +303,7 @@ halychian_culture = {
 		mishar = negative
 		astrakhani = negative
 		mongolian_culture = enemy
+		armenian_culture = positive
 	}
 
 	culture_groups = {

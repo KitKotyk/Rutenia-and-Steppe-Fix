@@ -285,6 +285,10 @@ countries = {
 			ruthenian
 		}
 
+		tolerated_cultures = {
+			moldovan
+		}
+
 		capital = bratslav
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
@@ -352,6 +356,12 @@ countries = {
 		}
 
 		liturgical_language = church_slavonic_language
+
+		accepted_cultures = {			
+			verkhovian
+			ryazanian
+			cossack_culture
+		}
 
 		capital = kursk
 		starting_technology_level = 3

@@ -1,0 +1,15 @@
+﻿TRY_INJECT:komi = {
+	opinions = {
+		besermyan = kindred
+	}
+}
+
+TRY_INJECT:besermyan = {
+	language = permic_language
+}
+
+TRY_INJECT:udmurt = {
+	opinions = {
+		besermyan = kindred
+	}
+}

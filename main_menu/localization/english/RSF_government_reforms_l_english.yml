@@ -4,6 +4,10 @@
  nomadic_societies_reform: "Nomadic Societies"
  nomadic_societies_reform_desc: "In the aftermath of Mongol fragmentation, nomadic polities increasingly prioritize internal organization over external diplomacy, consolidating authority within tribal and noble hierarchies. This shift strengthens the mobilization capacity of both tribal and aristocratic levies, reflecting a more structured distribution of obligations within the steppe."
 
+ # Ruthenian Kingdom
+ kingdom_of_rus_reform: "Ruthenian Kingdom"
+ kingdom_of_rus_reform_desc: "Danylo of Halych was crowned King of Rus in 1253, restoring royal dignity to the lands of the old Rurikid realm. The crown rests on the boyar council, the prince's druzhyna and the cities of Halych, Volodymyr and Lviv, so that the realm can answer both the Latin West and the Steppe."
+
  # Rus Appanages
  rus_appanage_reform: "Rus Appanages"
  rus_appanage_reform_desc: "The lands of Rus are divided among the princes of the ruling dynasty, each governing his own appanage while acknowledging the seniority of the greater prince. Bound by kinship and custom, the Rurikid princes share a common realm, yet jealously guard the rights and privileges of their own domains."

@@ -1509,7 +1509,7 @@ chrudim = { topography = flatland vegetation = grasslands climate = continental 
 kutna_hora = { modifier = kutna_hora_silver_mines_base topography = flatland vegetation = woods climate = continental religion = catholic culture = czech raw_material = silver}
 litomysl = { topography = plateau vegetation = grasslands climate = continental religion = catholic culture = czech raw_material = wheat}
 nemecky_brod = { topography = plateau vegetation = woods climate = continental religion = catholic culture = czech raw_material = wild_game}
-prachen = { topography = hills vegetation = forest climate = continental religion = catholic culture = czech raw_material = wool}
+prachen = { topography = hills vegetation = forest climate = continental religion = catholic culture = czech raw_material = fruit}
 husinec = { topography = hills vegetation = forest climate = continental religion = catholic culture = czech raw_material = lumber}
 pisek = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = czech raw_material = copper}
 prague = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = czech raw_material = wheat}
@@ -1525,7 +1525,7 @@ bitov = { topography = flatland vegetation = grasslands climate = continental re
 dacice = { topography = plateau vegetation = woods climate = continental religion = catholic culture = moravian raw_material = iron}
 jihlava = { topography = plateau vegetation = grasslands climate = continental religion = catholic culture = moravian raw_material = silver}
 brno = { topography = hills vegetation = farmland climate = continental religion = catholic culture = moravian raw_material = wine}
-pernstejn = { topography = hills vegetation = grasslands climate = continental religion = catholic culture = moravian raw_material = livestock}
+pernstejn = { topography = hills vegetation = grasslands climate = continental religion = catholic culture = moravian raw_material = fruit}
 hodonin = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = moravian raw_material = legumes}
 vyskov = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = moravian raw_material = wheat}
 olomouc = { topography = plateau vegetation = grasslands climate = continental religion = catholic culture = moravian raw_material = wheat}
@@ -3332,7 +3332,7 @@ targu_trotus = { topography = mountains vegetation = forest climate = subpolar r
 balti = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = moldovan raw_material = horses}
 hotin = { topography = hills vegetation = grasslands climate = continental religion = orthodox culture = moldovan raw_material = livestock}
 lipnic = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = wool}
-soroca = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = lumber}
+soroca = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = wine}
 viadineti = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = millet}
 barlad = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = livestock}
 adjud = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = moldovan raw_material = beeswax}
@@ -3368,7 +3368,7 @@ targul_saratii = { topography = flatland vegetation = woods climate = cold_semi_
 tutova = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = wheat}
 ungheni = { topography = hills vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = lumber}
 vaslui = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = livestock}
-orhei = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = moldovan raw_material = wine}
+orhei = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = lumber}
 chisinau = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = stone}
 gura_galbenei = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = moldovan raw_material = horses}
 targu_lapusnei = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = moldovan raw_material = fruit}
@@ -3417,7 +3417,7 @@ krupina = { topography = hills vegetation = forest climate = continental religio
 stary_tekov = { topography = hills vegetation = woods climate = continental religion = catholic culture = hungarian raw_material = fruit}
 zvolen = { topography = hills vegetation = forest climate = continental religion = catholic culture = slovak raw_material = lumber}
 khust = { topography = hills vegetation = forest climate = continental religion = orthodox culture = hungarian raw_material = fur}
-mezhorje = { topography = mountains vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = lumber}
+mezhorje = { topography = mountains vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = alum}
 sighet = { topography = mountains vegetation = forest climate = continental religion = orthodox culture = transylvanian raw_material = salt}
 cuhea = { topography = mountains vegetation = forest climate = continental religion = orthodox culture = transylvanian raw_material = stone}
 rakhiv = { topography = mountains vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = wool}
@@ -3429,7 +3429,7 @@ gemer = { topography = hills vegetation = woods climate = continental religion =
 podmuran = { topography = hills vegetation = forest climate = continental religion = catholic culture = slovak raw_material = iron}
 rimavska_sobota = { topography = flatland vegetation = forest climate = continental religion = catholic culture = slovak raw_material = copper}
 roznava = { topography = hills vegetation = forest climate = continental religion = catholic culture = slovak raw_material = stone}
-salgotarjan = { topography = flatland vegetation = woods climate = continental religion = catholic culture = hungarian raw_material = wild_game}
+salgotarjan = { topography = flatland vegetation = woods climate = continental religion = catholic culture = hungarian raw_material = sand}
 bratislava = { topography = hills vegetation = farmland climate = continental religion = catholic culture = danube_bavarian raw_material = beeswax}
 hlohovec = { topography = flatland vegetation = woods climate = continental religion = catholic culture = slovak raw_material = wheat}
 holic = { topography = flatland vegetation = forest climate = continental religion = catholic culture = slovak raw_material = lumber}
@@ -3495,7 +3495,7 @@ buda = { topography = flatland vegetation = woods climate = continental religion
 esztergom = { topography = hills vegetation = woods climate = continental religion = catholic culture = hungarian raw_material = marble}
 komarom = { topography = wetlands vegetation = farmland climate = continental religion = catholic culture = hungarian raw_material = fish}
 tata = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = hungarian raw_material = livestock}
-fehervar = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = hungarian raw_material = wheat}
+fehervar = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = hungarian raw_material = legumes}
 adony = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = hungarian raw_material = livestock}
 kalocsa = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = hungarian raw_material = fruit}
 papa = { topography = flatland vegetation = woods climate = continental religion = catholic culture = hungarian raw_material = wild_game}
@@ -3681,12 +3681,12 @@ leczyca = { topography = flatland vegetation = woods climate = continental relig
 lodz = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = sand}
 orlow = { topography = flatland vegetation = woods climate = continental religion = catholic culture = mazovian raw_material = horses}
 zgierz = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = iron}
-sieradz = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = lesser_polish raw_material = millet}
-brzeznica = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = millet}
+sieradz = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = lesser_polish raw_material = legumes}
+brzeznica = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = wheat}
 piotrkow_trybunalski = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = beeswax}
 radomsko = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = millet}
 szadek = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = millet}
-turek = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = lesser_polish raw_material = millet}
+turek = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = lesser_polish raw_material = fruit}
 tuszyn = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = wool}
 uniejow = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = wool}
 wielun = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = lesser_polish raw_material = wool}
@@ -3721,7 +3721,7 @@ wielen = { topography = flatland vegetation = woods climate = continental religi
 pyzdry = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = greater_polish raw_material = wool}
 kozmin = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = greater_polish raw_material = alum}
 sroda_wielkopolska = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = greater_polish raw_material = millet}
-walcz = { topography = flatland vegetation = forest climate = continental religion = catholic culture = markish raw_material = wild_game}
+walcz = { topography = flatland vegetation = forest climate = continental religion = catholic culture = markish raw_material = fruit}
 czaplinek = { topography = flatland vegetation = woods climate = continental religion = catholic culture = markish raw_material = lumber}
 czlopa = { topography = flatland vegetation = forest climate = continental religion = catholic culture = markish raw_material = livestock}
 znin = { topography = flatland vegetation = woods climate = continental religion = catholic culture = greater_polish raw_material = wheat}
@@ -3745,18 +3745,18 @@ lukow = { topography = flatland vegetation = woods climate = continental religio
 lubartow = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = fiber_crops}
 urzedow = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = iron}
 nowy_sacz = { topography = hills vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = iron}
-biecz = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = fiber_crops}
+biecz = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = wheat}
 czchow = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = wool}
 jaslo = { topography = hills vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = iron}
 nowy_targ = { topography = plateau vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = fur}
-pilzno = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = wool}
+pilzno = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = legumes}
 busko_zdroj = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = stone}
 debica = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = wild_game}
 tarnow = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = lesser_polish raw_material = salt}
 wislica = { topography = wetlands vegetation = grasslands climate = continental religion = catholic culture = lesser_polish raw_material = fiber_crops}
-radom = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = clay}
+radom = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = fruit}
 ilza = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = wheat}
-stezyca = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = dyes}
+stezyca = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = wild_game}
 szydlowiec = { topography = flatland vegetation = woods climate = continental religion = catholic culture = lesser_polish raw_material = iron}
 zwolen = { topography = flatland vegetation = forest climate = continental religion = catholic culture = lesser_polish raw_material = wool}
 sandomierz = { topography = wetlands vegetation = farmland climate = continental religion = catholic culture = lesser_polish raw_material = horses}
@@ -3770,7 +3770,7 @@ zywiec = { topography = hills vegetation = woods climate = continental religion 
 ashmyany = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = wild_game}
 halshany = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = medicaments}
 hieraniony = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = lumber}
-kreva = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = lumber}
+kreva = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = coal}
 braslaw = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = fur}
 drysvyaty = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = fiber_crops}
 ezerenai = { topography = wetlands vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = lumber}
@@ -3790,9 +3790,9 @@ trakai = { topography = wetlands vegetation = forest climate = continental relig
 lazdijai = { topography = flatland vegetation = woods climate = continental religion = romuva culture = sudovian raw_material = millet}
 onushkis = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = clay}
 merkine = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = fur}
-svir = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = millet}
+svir = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = fruit}
 dokshytsy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polatskian_culture raw_material = clay}
-hlybokaye = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = polatskian_culture raw_material = lumber}
+hlybokaye = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = polatskian_culture raw_material = stone}
 myadzyel = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = wild_game}
 svencionys = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = beeswax}
 vileyka = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = millet}
@@ -3939,7 +3939,7 @@ rychbach = { topography = flatland vegetation = farmland climate = continental r
 niemcza = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = silesian raw_material = stone}
 ziebice = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = silesian raw_material = goods_gold}
 tesin = { topography = hills vegetation = woods climate = continental religion = catholic culture = silesian raw_material = stone}
-bielsko = { topography = hills vegetation = woods climate = continental religion = catholic culture = silesian raw_material = lumber}
+bielsko = { topography = hills vegetation = woods climate = continental religion = catholic culture = silesian raw_material = legumes}
 bytom = { topography = flatland vegetation = woods climate = continental religion = catholic culture = silesian raw_material = silver}
 kozle = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = silesian raw_material = wheat}
 pszczyna = { topography = flatland vegetation = woods climate = continental religion = catholic culture = silesian raw_material = coal}
@@ -3965,7 +3965,7 @@ east_gulf_of_finland = { topography = narrows climate = continental}
 grodno = { topography = flatland vegetation = woods climate = continental religion = romuva culture = sudovian raw_material = lumber}
 bershty = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = livestock}
 grodek = { topography = flatland vegetation = forest climate = continental religion = romuva culture = mazovian raw_material = fiber_crops}
-masty = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = livestock}
+masty = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = stone}
 sokolka = { topography = flatland vegetation = forest climate = continental religion = romuva culture = sudovian raw_material = wheat}
 kletsk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = beeswax}
 bolshie_krugovichi = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = clay}
@@ -3984,7 +3984,7 @@ lyakhavichy = { topography = flatland vegetation = forest climate = continental 
 lyubcha = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = aukstaitian raw_material = livestock}
 nyasvizh = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = legumes}
 turets = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = livestock}
-rechytsa = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = polesian_culture raw_material = wheat}
+rechytsa = { topography = wetlands vegetation = grasslands climate = continental religion = orthodox culture = polesian_culture raw_material = wheat}
 babruysk = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = lumber}
 luchin = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = beeswax}
 rahachow = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = lumber}
@@ -4007,7 +4007,7 @@ romen = { topography = flatland vegetation = woods climate = continental religio
 pryluky = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = severian raw_material = fruit}
 chornukhy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = severian raw_material = wool}
 lypova_dolyna = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = severian raw_material = beeswax}
-lubny = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = legumes}
+lubny = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = legumes}
 pyriatyn = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = millet}
 horodyshche = { topography = wetlands vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = wool}
 horoshino = { topography = wetlands vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
@@ -4025,7 +4025,7 @@ velyki_sorochyntsi = { topography = flatland vegetation = woods climate = contin
 hovtva = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = saltpeter}
 opishnya = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = horses}
 bratslav = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = medicaments}
-balta = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = wild_game}
+balta = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wild_game}
 bershad = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = lumber}
 drahushiv = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
 karabul = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = beeswax}
@@ -4036,7 +4036,7 @@ letychiv = { topography = flatland vegetation = forest climate = continental rel
 mezhybozhe = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = fruit}
 mohyliv_podilskyi = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = fish}
 rov = { topography = hills vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = fiber_crops}
-torhovytsia = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = legumes}
+torhovytsia = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = legumes}
 teplyk = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = fur}
 tsybuliv = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = horses}
 uman = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = fruit}
@@ -4048,7 +4048,7 @@ sokilets = { topography = hills vegetation = woods climate = continental religio
 bakota = { topography = hills vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
 horodok = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wool}
 kamianets_podilskyi = { topography = hills vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = millet}
-zalishchyky = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = halychian_culture raw_material = sand}
+zalishchyky = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = halychian_culture raw_material = sand}
 brest_litowsk = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = polesian_culture raw_material = millet}
 biala_podlaska = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = mazovian raw_material = wool}
 chernyany = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = fiber_crops}
@@ -4063,7 +4063,7 @@ drahichyn = { topography = flatland vegetation = forest climate = continental re
 liubeshiv = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = legumes}
 motal = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = iron}
 nobel = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = fur}
-turov = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = wool}
+turov = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = wild_game}
 davyd_haradok = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = fruit}
 dubrovytsia = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = amber}
 hlynne = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = clay}
@@ -4074,8 +4074,8 @@ grabowiec = { topography = flatland vegetation = woods climate = continental rel
 lubaczow = { topography = flatland vegetation = forest climate = continental religion = catholic culture = volhynian_culture raw_material = wild_game}
 sokal = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = fur}
 drohobych = { topography = hills vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = salt}
-sambir = { topography = hills vegetation = woods climate = continental religion = orthodox culture = halychian_culture raw_material = stone}
-stryi = { topography = hills vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = lumber}
+sambir = { topography = hills vegetation = woods climate = continental religion = orthodox culture = halychian_culture raw_material = lumber}
+stryi = { topography = hills vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = stone}
 turka = { topography = plateau vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = wool}
 halych = { topography = hills vegetation = farmland climate = continental religion = orthodox culture = halychian_culture raw_material = wheat}
 bohorodchany = { topography = mountains vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = lumber}
@@ -4090,7 +4090,7 @@ bereschany = { topography = hills vegetation = woods climate = continental relig
 brody = { topography = hills vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = livestock}
 zhovkva = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = halychian_culture raw_material = millet}
 yavoriv = { topography = hills vegetation = woods climate = continental religion = orthodox culture = halychian_culture raw_material = fiber_crops}
-zvenyhorod = { topography = hills vegetation = grasslands climate = continental religion = orthodox culture = halychian_culture raw_material = wheat}
+zvenyhorod = { topography = hills vegetation = grasslands climate = continental religion = orthodox culture = halychian_culture raw_material = horses}
 przemysl = { topography = hills vegetation = farmland climate = continental religion = catholic culture = halychian_culture raw_material = fruit}
 piskorowice = { topography = flatland vegetation = forest climate = continental religion = catholic culture = volhynian_culture raw_material = iron}
 rzeszow = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = halychian_culture raw_material = millet}
@@ -4098,7 +4098,7 @@ yaroslav_poland = { topography = flatland vegetation = grasslands climate = cont
 sanok = { topography = hills vegetation = woods climate = continental religion = catholic culture = halychian_culture raw_material = salt}
 krosno = { topography = hills vegetation = forest climate = continental religion = catholic culture = halychian_culture raw_material = lumber}
 lesko = { topography = mountains vegetation = forest climate = continental religion = catholic culture = halychian_culture raw_material = iron}
-terebovlia = { topography = hills vegetation = grasslands climate = continental religion = orthodox culture = halychian_culture raw_material = legumes}
+terebovlia = { topography = hills vegetation = woods climate = continental religion = orthodox culture = halychian_culture raw_material = legumes}
 khorostkiv = { topography = hills vegetation = forest climate = continental religion = orthodox culture = halychian_culture raw_material = livestock}
 ternopil = { topography = hills vegetation = farmland climate = continental religion = orthodox culture = halychian_culture raw_material = wheat}
 zhydachiv = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = halychian_culture raw_material = clay}
@@ -4115,9 +4115,9 @@ horodnia = { topography = flatland vegetation = forest climate = continental rel
 liubech = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = severian raw_material = sand}
 lutava = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = fish}
 sosnytsia = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = severian raw_material = fur}
-snovsk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = severian raw_material = millet}
+snovsk = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = severian raw_material = millet}
 gomel = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = polesian_culture raw_material = wild_game}
-chachersk = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = iron}
+chachersk = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = iron}
 dobrush = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = severian raw_material = legumes}
 tereshkovichy = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = severian raw_material = fiber_crops}
 volosovichy = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = livestock}
@@ -4129,21 +4129,21 @@ putyvl = { topography = flatland vegetation = woods climate = continental religi
 novhorod_siverskyi = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = lumber}
 hlukhiv = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = severian raw_material = livestock}
 verba = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = clay}
-voronizh_chernihiv = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = severian raw_material = fiber_crops}
+voronizh_chernihiv = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = severian raw_material = fiber_crops}
 znobov = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = severian raw_material = sand}
 starodub_siverskyi = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = millet}
-drokov = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = stone}
+drokov = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = stone}
 klintsy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = severian raw_material = wild_game}
 mglin = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = wheat}
 popowa_gora = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = millet}
-ropsk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = severian raw_material = fruit}
+ropsk = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = severian raw_material = fruit}
 radogosch = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = livestock}
 trubchevsk = { topography = wetlands vegetation = farmland climate = continental religion = orthodox culture = severian raw_material = legumes}
 boldyzh = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = fur}
 dmitriyev = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = livestock}
 rylsk = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = wool}
 sevsk = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = lumber}
-chelm = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = volhynian_culture raw_material = livestock}
+chelm = { topography = flatland vegetation = woods climate = continental religion = catholic culture = volhynian_culture raw_material = livestock}
 krasnystaw = { topography = flatland vegetation = woods climate = continental religion = catholic culture = volhynian_culture raw_material = millet}
 liuboml = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = sand}
 ratne = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = lumber}
@@ -4160,32 +4160,32 @@ rozhyshche = { topography = flatland vegetation = woods climate = continental re
 stepan = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = dyes}
 volodymyrets = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = fish}
 rivne = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = volhynian_culture raw_material = livestock}
-kostopil = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = amber}
+kostopil = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = amber}
 ostroh = { topography = flatland vegetation = farmland climate = continental religion = orthodox culture = volhynian_culture raw_material = wild_game}
-peresopnytsya = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = legumes}
-volodymyr = { topography = flatland vegetation = farmland climate = continental religion = orthodox culture = volhynian_culture raw_material = wheat}
+peresopnytsya = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = stone}
+volodymyr = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = wheat}
 kamin = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = livestock}
 kovel = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = coal}
 melnytsya = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = millet}
 turiisk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = fiber_crops}
 novohrad_volynskyi = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = wheat}
-iziaslav = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = lumber}
+iziaslav = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = volhynian_culture raw_material = lumber}
 korets = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = iron}
 liubar = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = clay}
 polonne = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = volhynian_culture raw_material = fur}
 bila_tserkva = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = legumes}
-bohuslav = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = wild_game}
+bohuslav = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = wild_game}
 kaharlyk = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = fish}
 kaniv = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = horses}
 sherbiv = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = lumber}
 skvyra = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = livestock}
 cherkasy = { topography = flatland vegetation = farmland climate = continental religion = orthodox culture = ruthenian raw_material = millet}
-chyhyryn = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = lumber}
-korsun = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = sand}
-lebedyn = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
+chyhyryn = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = lumber}
+korsun = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = sand}
+lebedyn = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wool}
 rozkishna = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
 smila = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = coal}
-zvenyhorodka = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = fiber_crops}
+zvenyhorodka = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = fiber_crops}
 chornobyl = { modifier = chornobyl_forest topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = wild_game}
 belaya_soroka = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = clay}
 brahin = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = lumber}
@@ -4199,10 +4199,10 @@ zdvizhen = { topography = flatland vegetation = forest climate = continental rel
 olevsk = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = lumber}
 kopyshche = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = fiber_crops}
 viry = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = fur}
-yemilchyne = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = millet}
+yemilchyne = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = millet}
 ovruch = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = stone}
 bilokorovychi = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = iron}
-korosten = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = horses}
+korosten = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = wheat}
 malyn = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = lumber}
 narodychi = { topography = wetlands vegetation = forest climate = continental religion = orthodox culture = polesian_culture raw_material = fur}
 stodolichi = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polesian_culture raw_material = amber}
@@ -4211,7 +4211,7 @@ berdychiv = { topography = flatland vegetation = woods climate = continental rel
 chudniv = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = livestock}
 chortolisy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = fiber_crops}
 korostyshiv = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = fur}
-mychesk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
+mychesk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = horses}
 barysaw = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polatskian_culture raw_material = fur}
 bobr = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polatskian_culture raw_material = livestock}
 krupki = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = polatskian_culture raw_material = lumber}
@@ -4494,7 +4494,7 @@ qirq_yer = { topography = hills vegetation = woods climate = cold_semi_arid reli
 lusta = { topography = mountains vegetation = woods climate = continental religion = orthodox culture = pontic_greek_culture raw_material = fruit natural_harbor_suitability = 0.00}
 qarasuvbazar = { topography = plateau vegetation = woods climate = cold_semi_arid religion = sunni culture = crimean raw_material = lumber}
 crimean_mountains = { topography = mountain_wasteland vegetation = woods climate = continental}
-kaffa = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = pontic_greek_culture raw_material = wine natural_harbor_suitability = 0.75}
+kaffa = { topography = hills vegetation = grasslands climate = continental religion = orthodox culture = pontic_greek_culture raw_material = wine natural_harbor_suitability = 0.75}
 soldaia = { topography = mountains vegetation = woods climate = continental religion = orthodox culture = pontic_greek_culture raw_material = fish natural_harbor_suitability = 0.25}
 vosporo = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = pontic_greek_culture raw_material = fruit natural_harbor_suitability = 0.40}
 seyitler = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = crimean raw_material = livestock}
@@ -4561,23 +4561,23 @@ rozdory = { topography = flatland vegetation = grasslands climate = continental 
 hryshyne = { topography = flatland vegetation = sparse climate = continental religion = sunni culture = crimean raw_material = horses}
 pavlohrad = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = wool}
 yelanets = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = ruthenian raw_material = fiber_crops}
-usivka = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = stone}
+usivka = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = ruthenian raw_material = stone}
 mala_vyska = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = millet}
-umanske = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wool}
+umanske = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
 ingul = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = ruthenian raw_material = livestock}
 petrove = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = ruthenian raw_material = wheat}
 karlivka = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = livestock}
 kolomak = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = millet}
 berestyn = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = horses}
 samarchyk = { topography = wetlands vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = fiber_crops}
-oril = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = fruit}
+oril = { topography = wetlands vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = fruit}
 ternivka = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = livestock}
 kodak = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = legumes}
 myshuryn_rih = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = beeswax}
 sofiivka = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = ruthenian raw_material = wool}
 kryvyi_rih = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = ruthenian raw_material = iron}
-tomakivka = { topography = wetlands vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = livestock}
-mykytyn_rih = { topography = wetlands vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = ruthenian raw_material = wild_game}
+tomakivka = {  modifier = velykyi_luh topography = wetlands vegetation = grasslands climate = continental religion = orthodox culture = ruthenian raw_material = livestock}
+mykytyn_rih = { modifier = velykyi_luh topography = wetlands vegetation = grasslands climate = cold_semi_arid religion = orthodox culture = ruthenian raw_material = wild_game}
 kursk = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = severian raw_material = millet}
 fatezh = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = wool}
 opalkova = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = severian raw_material = legumes}
@@ -4702,7 +4702,7 @@ kumylzhenskaya = { topography = flatland vegetation = grasslands climate = cold_
 zimnyatsky = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = astrakhani raw_material = horses}
 malodelskaya = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = sunni culture = astrakhani raw_material = millet}
 ilovlya = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = astrakhani raw_material = livestock}
-mechet = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = sunni culture = astrakhani raw_material = millet}
+mechet = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = astrakhani raw_material = millet}
 stepanevka = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = astrakhani raw_material = fruit}
 sarai_al_jadid = { topography = flatland vegetation = sparse climate = cold_arid religion = sunni culture = astrakhani raw_material = wheat}
 beljamen = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = astrakhani raw_material = wheat}
@@ -4817,7 +4817,7 @@ dukhovnitskoye = { topography = flatland vegetation = sparse climate = cold_semi
 sakminskoye_vodokhranilishche = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = nogai raw_material = livestock}
 yershov = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = nogai raw_material = wool}
 moscow = { topography = flatland vegetation = farmland climate = continental religion = orthodox culture = muscovite raw_material = wheat}
-bronnitsy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = muscovite raw_material = wool}
+bronnitsy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = muscovite raw_material = coal}
 odintsovo = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = muscovite raw_material = legumes}
 pushkino = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = muscovite raw_material = lumber}
 rogozh = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = muscovite raw_material = millet}
@@ -4884,7 +4884,7 @@ yotkino = { topography = flatland vegetation = woods climate = continental relig
 dorogobuzh = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = wheat}
 demensk = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = wild_game}
 gorodechnya = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = millet}
-mozhino = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = lumber}
+mozhino = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = beeswax}
 shui = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = legumes}
 yartsevo = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = millet}
 kozlov_vyazma = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = muscovite raw_material = stone}
@@ -4896,7 +4896,7 @@ roslavl = { topography = flatland vegetation = forest climate = continental reli
 izyaslavl = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = fruit}
 pustosel = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = clay}
 rognedino = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = wheat}
-zaroy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = wheat}
+zaroy = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = coal}
 smolensk = { topography = flatland vegetation = farmland climate = continental religion = orthodox culture = smolenskian_culture raw_material = millet}
 belik = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = wheat}
 berezhnyany = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = livestock}
@@ -4912,16 +4912,16 @@ nizhelskoe = { topography = flatland vegetation = forest climate = continental r
 zhizhets = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = polatskian_culture raw_material = fiber_crops}
 lake_dvinye = { topography = lakes climate = continental}
 lake_zhizhitskoye = { topography = lakes climate = continental}
-verzhavsk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = millet}
+verzhavsk = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = lumber}
 demidov = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = wool}
 katyn = { topography = flatland vegetation = forest climate = continental religion = orthodox culture = smolenskian_culture raw_material = legumes}
-luchani = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polatskian_culture raw_material = lumber}
+luchani = { topography = wetlands vegetation = woods climate = continental religion = orthodox culture = polatskian_culture raw_material = coal}
 shchuchye_smolensk = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = sand}
 vetlitsy = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = fiber_crops}
 vyazma = { topography = flatland vegetation = farmland climate = continental religion = orthodox culture = smolenskian_culture raw_material = wool}
 izdeshkovo = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = smolenskian_culture raw_material = fruit}
 khlepen = { topography = flatland vegetation = woods climate = continental religion = orthodox culture = muscovite raw_material = lumber}
-kholm_zhirkovsky = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = smolenskian_culture raw_material = wheat}
+kholm_zhirkovsky = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = smolenskian_culture raw_material = lumber}
 sychyovka = { topography = flatland vegetation = grasslands climate = continental religion = orthodox culture = muscovite raw_material = wheat}
 kasimov = { topography = flatland vegetation = woods climate = continental religion = sunni culture = mishar raw_material = legumes}
 ardatov = { topography = flatland vegetation = forest climate = continental religion = sunni culture = kazani raw_material = medicaments}
@@ -6145,7 +6145,7 @@ hindu_kush6 = { topography = mountain_wasteland vegetation = desert climate = co
 hindu_kush7 = { topography = mountain_wasteland vegetation = desert climate = continental}
 bakanas = { topography = plateau vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = fruit}
 ashchyozek = { topography = plateau vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = wheat}
-dagandely = { topography = plateau vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = wild_game}
+dagandely = { topography = plateau vegetation = sparse climate = cold_arid religion = sunni culture = uzbek_culture raw_material = wild_game}
 koksala = { topography = flatland vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = millet}
 sayak = { topography = plateau vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = fish}
 baytak = { topography = flatland vegetation = sparse climate = cold_arid religion = sunni culture = nogai raw_material = horses}
@@ -6302,7 +6302,7 @@ qonirat = { topography = wetlands vegetation = desert climate = cold_arid religi
 shimbay = { topography = wetlands vegetation = desert climate = cold_arid religion = sunni culture = nogai raw_material = wool}
 xojeli = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = nogai raw_material = millet}
 aral_sea = { topography = lakes climate = cold_arid}
-khiva = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = nogai raw_material = legumes}
+khiva = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = nogai raw_material = medicaments}
 darganata = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = khorezmian_culture raw_material = cotton}
 hazarasp = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = khorezmian_culture raw_material = clay}
 urgench = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = nogai raw_material = fruit}
@@ -12288,9 +12288,9 @@ azhbulat = { topography = lakes climate = cold_semi_arid}
 karasor = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = kyrgyz_culture raw_material = wool}
 tuzdysor = { topography = wetlands vegetation = sparse climate = cold_semi_arid religion = shamanism culture = chelkans_culture raw_material = stone}
 lake_tuzdysor = { topography = lakes climate = cold_semi_arid}
-karkaraly = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = kyrgyz_culture raw_material = iron}
+karkaraly = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = kyrgyz_culture raw_material = iron}
 lake_karasor = { topography = lakes climate = cold_semi_arid}
-balyktykol = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = sunni culture = uzbek_culture raw_material = horses}
+balyktykol = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = uzbek_culture raw_material = horses}
 zmeinogorsk = { topography = flatland vegetation = woods climate = continental religion = tengri culture = telengit_culture raw_material = lumber}
 shemonayevskoye = { topography = flatland vegetation = grasslands climate = continental religion = tengri culture = telengit_culture raw_material = fruit}
 oskemen = { topography = hills vegetation = grasslands climate = continental religion = tengri culture = tubalar_culture raw_material = sand}
@@ -12305,7 +12305,7 @@ zyryan = { topography = hills vegetation = forest climate = continental religion
 sarybulak = { topography = plateau vegetation = grasslands climate = continental religion = sunni culture = uzbek_culture raw_material = millet}
 zhanaarka = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = uzbek_culture raw_material = horses}
 arkat = { topography = plateau vegetation = grasslands climate = continental religion = sunni culture = uzbek_culture raw_material = wool}
-kaynar_atbai = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = uzbek_culture raw_material = wool}
+kaynar_atbai = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = uzbek_culture raw_material = wool}
 takhir = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = sunni culture = uzbek_culture raw_material = clay}
 suzun = { topography = flatland vegetation = forest climate = continental religion = tengri culture = teleut_culture raw_material = wild_game}
 berdsk = { topography = flatland vegetation = forest climate = continental religion = tengri culture = teleut_culture raw_material = lumber}

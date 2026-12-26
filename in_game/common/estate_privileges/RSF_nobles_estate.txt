@@ -37,3 +37,23 @@ chynsh_privilege = {		# Chynsh – historical later Ruthenian tax in form of mon
 		global_peasant_enfranchisment = -0.05
 	}
 }
+
+
+salt_mining_privilege = {		# Halychan salt mining – historical Halych boiar rights to trade 
+	estate = nobles_estate
+
+	potential = {
+		has_or_had_tag = HAL
+	}
+
+	allow = {}	
+	can_revoke = {}
+
+	country_modifier = {
+		nobles_estate_target_satisfaction = small_privilege_target_satisfaction
+		global_nobles_estate_power = 1.0
+		nobles_estate_max_tax = -0.05
+		global_salt_output_modifier = 0.5
+	}
+}
+

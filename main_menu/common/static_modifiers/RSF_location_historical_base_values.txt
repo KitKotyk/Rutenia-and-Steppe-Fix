@@ -5,3 +5,12 @@ chornobyl_forest = {
 	}
 	local_wild_game_output_modifier = 1
 }
+
+# Velykyi Luh – Zaporizhian Sich locations, protected from 3 sides
+velykyi_luh = {
+	game_data = {
+		category = location
+	}
+	local_defensive = 0.25
+	local_food_production_mult = 0.15
+}

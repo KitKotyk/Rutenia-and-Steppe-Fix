@@ -28,5 +28,5 @@ legacy_of_prince_igor = { 				# 'Tale of Igor's Campaign', he was a N.-S. prince
 		} 
 	}
 
-	army_initiative = 0.1
+	army_initiative = 0.15
 }

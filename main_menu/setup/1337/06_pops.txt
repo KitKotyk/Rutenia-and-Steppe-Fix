@@ -15447,8 +15447,8 @@ hotin = {
 }
 lipnic = {
 	define_pop = {	type = clergy	size = 0.008	culture = moldovan	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.634	culture = moldovan	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.033	culture = halychian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.034	culture = moldovan	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.033	culture = halychian_culture	religion = orthodox }
 }
 soroca = {
 	define_pop = {	type = clergy	size = 0.010	culture = moldovan	religion = orthodox }
@@ -17408,19 +17408,23 @@ ashmyany = {
 	define_pop = {	type = peasants	size = 8.137	culture = aukstaitian	religion = romuva }
 }
 halshany = {
-	define_pop = {	type = peasants	size = 6.666	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 4.666	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 2.530	culture = polatskian_culture	religion = orthodox }
 }
 hieraniony = {
 	define_pop = {	type = clergy	size = 0.020	culture = aukstaitian	religion = romuva }
-	define_pop = {	type = peasants	size = 10.832	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 7.832	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 3.530	culture = polatskian_culture	religion = orthodox }
 }
 kreva = {
 	define_pop = {	type = clergy	size = 0.005	culture = aukstaitian	religion = romuva }
-	define_pop = {	type = peasants	size = 13.040	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 10.040	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 3.530	culture = polatskian_culture	religion = orthodox }
 }
 braslaw = {
 	define_pop = {	type = clergy	size = 0.023	culture = aukstaitian	religion = romuva }
-	define_pop = {	type = peasants	size = 12.795	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 8.795	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 4.530	culture = polatskian_culture	religion = orthodox }
 }
 drysvyaty = {
 	define_pop = {	type = peasants	size = 7.142	culture = aukstaitian	religion = romuva }
@@ -17456,7 +17460,8 @@ vilkaviskis = {
 }
 lida = {
 	define_pop = {	type = clergy	size = 0.012	culture = aukstaitian	religion = romuva }
-	define_pop = {	type = peasants	size = 12.438	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 8.438	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 4.003	culture = polesian_culture	religion = orthodox }
 }
 astrina = {
 	define_pop = {	type = peasants	size = 6.666	culture = aukstaitian	religion = romuva }
@@ -17513,7 +17518,8 @@ hlybokaye = {
 }
 myadzyel = {
 	define_pop = {	type = clergy	size = 0.005	culture = aukstaitian	religion = romuva }
-	define_pop = {	type = peasants	size = 13.326	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 10.326	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 3.530	culture = polatskian_culture	religion = orthodox }
 }
 svencionys = {
 	define_pop = {	type = clergy	size = 0.025	culture = aukstaitian	religion = romuva }
@@ -17521,7 +17527,8 @@ svencionys = {
 }
 vileyka = {
 	define_pop = {	type = clergy	size = 0.006	culture = aukstaitian	religion = romuva }
-	define_pop = {	type = peasants	size = 10.852	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 7.852	culture = aukstaitian	religion = romuva }
+	define_pop = {	type = peasants	size = 3.530	culture = polatskian_culture	religion = orthodox }
 }
 lake_narach = {
 }
@@ -18393,7 +18400,8 @@ lyakhavichy = {
 	define_pop = {	type = peasants	size = 10.011	culture = polesian_culture	religion = orthodox }
 }
 lyubcha = {
-	define_pop = {	type = peasants	size = 6.857	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.857	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.828	culture = aukstaitian	religion = romuva }
 }
 nyasvizh = {
 	define_pop = {	type = peasants	size = 8.875	culture = polesian_culture	religion = orthodox }
@@ -18410,11 +18418,13 @@ babruysk = {
 	define_pop = {	type = peasants	size = 9.310	culture = polesian_culture	religion = orthodox }
 }
 luchin = {
-	define_pop = {	type = peasants	size = 6.555	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 4.555	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.396	culture = polatskian_culture	religion = orthodox }
 }
 rahachow = {
 	define_pop = {	type = clergy	size = 0.003	culture = polesian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 8.720	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 6.720	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.396	culture = polatskian_culture	religion = orthodox }
 }
 streshyn = {
 	define_pop = {	type = peasants	size = 6.355	culture = polesian_culture	religion = orthodox }
@@ -18508,7 +18518,8 @@ lubny = {
 }
 pyriatyn = {
 	define_pop = {	type = clergy	size = 0.006	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.178	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.278	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.007	culture = severian	religion = orthodox }
 	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 horodyshche = {
@@ -18527,22 +18538,23 @@ zolotonosha = {
 	define_pop = {	type = clergy	size = 0.016	culture = ruthenian	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.051	culture = ruthenian	religion = orthodox }
 	define_pop = {	type = tribesmen	size = 1.416	culture = cossack_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 yahotyn = {
 	define_pop = {	type = clergy	size = 0.003	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.425	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.425	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.207	culture = severian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 pereiaslav = {
 	define_pop = {	type = clergy	size = 0.011	culture = ruthenian	religion = orthodox }
 	define_pop = {	type = peasants	size = 8.925	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 boryspil = {
 	define_pop = {	type = clergy	size = 0.008	culture = ruthenian	religion = orthodox }
 	define_pop = {	type = peasants	size = 7.096	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 oster = {
 	define_pop = {	type = clergy	size = 0.007	culture = ruthenian	religion = orthodox }
@@ -18556,8 +18568,9 @@ kozelets = {
 }
 yaroslavka = {
 	define_pop = {	type = clergy	size = 0.002	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.950	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 4.050	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.207	culture = severian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 poltava = {
 	define_pop = {	type = clergy	size = 0.006	culture = cossack_culture	religion = orthodox }
@@ -18792,8 +18805,8 @@ drahichyn = {
 }
 liubeshiv = {
 	define_pop = {	type = clergy	size = 0.007	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 5.441	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.910	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.441	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.910	culture = polesian_culture	religion = orthodox }
 }
 motal = {
 	define_pop = {	type = peasants	size = 8.166	culture = polesian_culture	religion = orthodox }
@@ -18815,7 +18828,8 @@ dubrovytsia = {
 	define_pop = {	type = peasants	size = 3.007	culture = volhynian_culture	religion = orthodox }
 }
 hlynne = {
-	define_pop = {	type = peasants	size = 8.500	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 6.500	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.564	culture = ruthenian			religion = orthodox }
 }
 stolin = {
 	define_pop = {	type = clergy	size = 0.009	culture = polesian_culture	religion = orthodox }
@@ -19077,7 +19091,7 @@ novhorod_siverskyi = {
 	define_pop = {	type = peasants	size = 11.444	culture = severian	religion = orthodox }
 }
 hlukhiv = {
-	define_pop = {	type = clergy	size = 0.008	culture = mongolian_culture	religion = orthodox }
+	define_pop = {	type = clergy	size = 0.008	culture = severian	religion = orthodox }
 	define_pop = {	type = peasants	size = 7.185	culture = severian	religion = orthodox }
 }
 verba = {
@@ -19193,7 +19207,8 @@ lutsk = {
 }
 chortoryisk = {
 	define_pop = {	type = clergy	size = 0.020	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 6.172	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.172	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.770	culture = polesian_culture	religion = orthodox }
 }
 peremyl = {
 	define_pop = {	type = peasants	size = 6.263	culture = volhynian_culture	religion = orthodox }
@@ -19207,7 +19222,8 @@ stepan = {
 }
 volodymyrets = {
 	define_pop = {	type = clergy	size = 0.019	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 8.419	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 7.419	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.770	culture = polesian_culture	religion = orthodox }
 }
 rivne = {
 	define_pop = {	type = clergy	size = 0.010	culture = volhynian_culture	religion = orthodox }
@@ -19241,33 +19257,36 @@ kovel = {
 	define_pop = {	type = peasants	size = 7.837	culture = volhynian_culture	religion = orthodox }
 }
 melnytsya = {
-	define_pop = {	type = peasants	size = 7.250	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.550	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.770	culture = polesian_culture	religion = orthodox }
 }
 turiisk = {
 	define_pop = {	type = peasants	size = 7.882	culture = volhynian_culture	religion = orthodox }
 }
 novohrad_volynskyi = {
 	define_pop = {	type = clergy	size = 0.014	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 7.414	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 6.414	culture = volhynian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.564	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 iziaslav = {
 	define_pop = {	type = peasants	size = 5.568	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 korets = {
 	define_pop = {	type = clergy	size = 0.023	culture = volhynian_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.130	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.564	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 liubar = {
 	define_pop = {	type = clergy	size = 0.022	culture = volhynian_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.322	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 polonne = {
 	define_pop = {	type = peasants	size = 5.061	culture = volhynian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.111	culture = cossack_culture	religion = orthodox }
 }
 bila_tserkva = {
 	define_pop = {	type = clergy	size = 0.005	culture = ruthenian	religion = orthodox }
@@ -19346,14 +19365,16 @@ belaya_soroka = {
 }
 brahin = {
 	define_pop = {	type = clergy	size = 0.015	culture = ruthenian	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.273	culture = polesian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.300	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.273	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 4.300	culture = ruthenian	religion = orthodox }
 }
 khoiniki = {
-	define_pop = {	type = peasants	size = 7.263	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.263	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.900	culture = ruthenian	religion = orthodox }
 }
 kholmyech = {
-	define_pop = {	type = peasants	size = 6.142	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 4.142	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.300	culture = ruthenian	religion = orthodox }
 }
 kyiv = {
 	define_pop = {	type = nobles	size = 0.005	culture = ruthenian	religion = orthodox }
@@ -19410,7 +19431,7 @@ ovruch = {
 	define_pop = {	type = peasants	size = 9.220	culture = ruthenian	religion = orthodox }
 }
 bilokorovychi = {
-	define_pop = {	type = peasants	size = 6.824	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = peasants	size = 8.824	culture = ruthenian	religion = orthodox }
 }
 korosten = {
 	define_pop = {	type = clergy	size = 0.028	culture = ruthenian	religion = orthodox }
@@ -19425,8 +19446,8 @@ narodychi = {
 	define_pop = {	type = peasants	size = 8.018	culture = ruthenian	religion = orthodox }
 }
 stodolichi = {
-	define_pop = {	type = peasants	size = 5.545	culture = polesian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.018	culture = ruthenian	religion = orthodox }
+	define_pop = {	type = peasants	size = 6.545	culture = polesian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.518	culture = ruthenian	religion = orthodox }
 }
 zhytomyr = {
 	define_pop = {	type = clergy	size = 0.009	culture = ruthenian	religion = orthodox }
@@ -19555,7 +19576,8 @@ klichaw = {
 	define_pop = {	type = peasants	size = 11.646	culture = polatskian_culture	religion = orthodox }
 }
 novy_bykhaw = {
-	define_pop = {	type = peasants	size = 6.250	culture = polatskian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 4.250	culture = polatskian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.003	culture = smolenskian_culture	religion = orthodox }
 }
 slawharad = {
 	define_pop = {	type = clergy	size = 0.015	culture = polatskian_culture	religion = orthodox }
@@ -21303,19 +21325,15 @@ usivka = {
 }
 mala_vyska = {
 	define_pop = {	type = clergy	size = 0.011	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 0.015	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 0.365	culture = crimean	religion = tengri }	
 	define_pop = {	type = tribesmen	size = 0.530	culture = crimean	religion = tengri }
 	define_pop = {	type = tribesmen	size = 0.516	culture = cossack_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 0.411	culture = cossack_culture	religion = orthodox }
 }
 umanske = {
 	define_pop = {	type = clergy	size = 0.006	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 0.005	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 0.210	culture = crimean	religion = tengri }	
-	define_pop = {	type = tribesmen	size = 0.750	culture = crimean	religion = tengri }
+	define_pop = {	type = tribesmen	size = 0.700	culture = crimean	religion = tengri }
 	define_pop = {	type = tribesmen	size = 0.656	culture = cossack_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 0.111	culture = cossack_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 0.311	culture = cossack_culture	religion = orthodox }
 }
 ingul = {
 	define_pop = {	type = clergy	size = 0.002	culture = crimean	religion = sunni }
@@ -21492,7 +21510,7 @@ rakitnoye = {
 }
 sudzha = {
 	define_pop = {	type = clergy	size = 0.004	culture = severian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.006	culture = severian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.306	culture = severian	religion = orthodox }
 }
 yelets = {
 	define_pop = {	type = peasants	size = 1.805	culture = verkhovian	religion = orthodox }
@@ -21661,7 +21679,7 @@ vovchansk = {
 }
 sumy = {
 	define_pop = {	type = clergy	size = 0.003	culture = severian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.037	culture = severian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.237	culture = severian	religion = orthodox }
 }
 glushkovo = {
 	define_pop = {	type = clergy	size = 0.003	culture = severian	religion = orthodox }
@@ -21669,7 +21687,7 @@ glushkovo = {
 }
 krasnopillia = {
 	define_pop = {	type = clergy	size = 0.009	culture = severian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.009	culture = severian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.209	culture = severian	religion = orthodox }
 }
 vilshana = {
 	define_pop = {	type = clergy	size = 0.037	culture = severian	religion = orthodox }
@@ -21745,7 +21763,7 @@ kuchugur = {
 berdiansk = {
 	define_pop = {	type = clergy	size = 0.045	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 0.458	culture = crimean	religion = sunni }
-	define_pop = {	type = peasants	size = 3.205	culture = crimean	religion = tengri }
+	define_pop = {	type = peasants	size = 1.205	culture = crimean	religion = tengri }
 	define_pop = {	type = tribesmen	size = 4.393	culture = crimean	religion = tengri }
 }
 
@@ -21922,13 +21940,15 @@ kalmius = {
 	define_pop = {	type = clergy	size = 0.006	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 0.102	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 0.280	culture = crimean	religion = tengri }
-	define_pop = {	type = tribesmen	size = 0.735	culture = crimean	religion = tengri }
+	define_pop = {	type = tribesmen	size = 0.435	culture = crimean	religion = tengri }
+	define_pop = {	type = peasants	size = 0.381	culture = alan_culture	religion = orthodox }
 }
 kamenskaya = {
 	define_pop = {	type = clergy	size = 0.002	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 0.224	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 0.130	culture = crimean	religion = tengri }
-	define_pop = {	type = tribesmen	size = 0.743	culture = crimean	religion = tengri }
+	define_pop = {	type = tribesmen	size = 0.443	culture = crimean	religion = tengri }
+	define_pop = {	type = peasants	size = 0.381	culture = alan_culture	religion = orthodox }
 }
 semikarakorsk = {
 	define_pop = {	type = clergy	size = 0.016	culture = astrakhani	religion = sunni }
@@ -21981,7 +22001,8 @@ konstantinovsk = {
 	define_pop = {	type = clergy	size = 0.014	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 2.669	culture = crimean	religion = sunni }
 	define_pop = {	type = peasants	size = 0.759	culture = crimean		religion = tengri }
-	define_pop = {	type = tribesmen	size = 3.114	culture = crimean	religion = tengri }
+	define_pop = {	type = tribesmen	size = 1.114	culture = crimean	religion = tengri }
+	define_pop = {	type = peasants	size = 1.381	culture = alan_culture	religion = orthodox }
 }
 tatsinskaya = {
 	define_pop = {	type = clergy	size = 0.002	culture = crimean	religion = sunni }
@@ -22190,9 +22211,9 @@ ilovlya = {
 mechet = {	
 	define_pop = {	type = clergy		size = 0.102	culture = mishar	religion = sunni }
 	define_pop = {	type = burghers		size = 1.263	culture = mishar	religion = sunni }
-	define_pop = {	type = peasants		size = 7.351	culture = mishar	religion = sunni }
+	define_pop = {	type = peasants		size = 4.351	culture = mishar	religion = sunni }
 	define_pop = {	type = peasants		size = 3.587	culture = mishar	religion = tengri }
-	define_pop = {	type = tribesmen	size = 6.597	culture = astrakhani	religion = sunni }
+	define_pop = {	type = tribesmen	size = 3.597	culture = astrakhani	religion = sunni }
 	define_pop = {	type = tribesmen	size = 0.459	culture = astrakhani	religion = tengri }
 }
 stepanevka = {	
@@ -22368,9 +22389,9 @@ srednyaya_akhtuba = {
 	define_pop = {	type = burghers	size = 0.100	culture = mongolian_culture	religion = sunni }
 	define_pop = {	type = burghers	size = 1.955	culture = mishar	religion = sunni }
 	define_pop = {	type = burghers	size = 0.654	culture = ruthenian		religion = orthodox }
-	define_pop = {	type = peasants	size = 11.765	culture = mishar	religion = sunni }
-	define_pop = {	type = peasants	size = 5.478	culture = astrakhani	religion = tengri }
-	define_pop = {	type = tribesmen	size = 5.563	culture = mishar	religion = tengri }
+	define_pop = {	type = peasants	size = 10.765	culture = mishar	religion = sunni }
+	define_pop = {	type = peasants	size = 2.478	culture = astrakhani	religion = tengri }
+	define_pop = {	type = tribesmen	size = 2.563	culture = mishar	religion = tengri }
 	define_pop = {	type = slaves	size = 0.952	culture = mishar	religion = tengri }
 	define_pop = {	type = slaves	size = 1.114	culture = ruthenian		religion = orthodox }
 }
@@ -23324,7 +23345,8 @@ demidov = {
 	define_pop = {	type = peasants	size = 2.005	culture = smolenskian_culture	religion = orthodox }
 }
 katyn = {
-	define_pop = {	type = peasants	size = 4.545	culture = smolenskian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.545	culture = smolenskian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.182	culture = polatskian_culture	religion = orthodox }
 }
 luchani = {
 	define_pop = {	type = clergy	size = 0.020	culture = polatskian_culture	religion = orthodox }
@@ -23652,8 +23674,9 @@ russky_kameshkir = {
 }
 atkarsk = {
 	define_pop = {	type = clergy	size = 0.020	culture = mishar	religion = sunni }
-	define_pop = {	type = peasants	size = 1.835	culture = mishar	religion = sunni }
-	define_pop = {	type = tribesmen	size = 1.753	culture = mishar	religion = tengri }
+	define_pop = {	type = peasants	size = 1.335	culture = mishar	religion = sunni }
+	define_pop = {	type = tribesmen	size = 1.253	culture = mishar	religion = tengri }
+	define_pop = {	type = peasants	size = 1.004	culture = moksha_culture	religion = moksha_religion }
 }
 lysye_gory = {
 	define_pop = {	type = clergy	size = 0.016	culture = mishar	religion = sunni }
@@ -23979,7 +24002,8 @@ chamzinka = {
 }
 saransk = {
 	define_pop = {	type = clergy	size = 0.029	culture = mongolian_culture	religion = sunni }
-	define_pop = {	type = tribesmen	size = 6.696	culture = moksha_culture	religion = moksha_religion }
+	define_pop = {	type = tribesmen	size = 4.696	culture = moksha_culture	religion = moksha_religion }
+	define_pop = {	type = tribesmen	size = 2.114	culture = erzya_culture	religion = erzya_religion }
 }
 nizhny_novgorod = {
 	define_pop = {	type = clergy	size = 0.008	culture = muscovite	religion = orthodox }
@@ -25093,7 +25117,8 @@ opochka = {
 }
 sebech = {
 	define_pop = {	type = clergy	size = 0.004	culture = polatskian_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.281	culture = polatskian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.281	culture = polatskian_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.696	culture = novgorodian	religion = orthodox }
 }
 slavkovitchi = {
 	define_pop = {	type = clergy	size = 0.005	culture = novgorodian	religion = orthodox }

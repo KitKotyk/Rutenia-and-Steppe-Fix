@@ -6,12 +6,16 @@
 	tags = { caucasian_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
-		greek_culture = positive
+		greek_culture = kindred
 		cappadocian_greek_culture = kindred
 		pontic_greek_culture = kindred
 		gothic_culture = positive
 		georgian_culture = positive
-		alan_culture = kindred
+		alan_culture = positive
+		ruthenian = positive
+		volhynian_culture = positive
+		halychian_culture = positive
+		ligurian = positive
 	}	
 
 	culture_groups = {
@@ -142,6 +146,10 @@ jasz_culture = { #https://en.wikipedia.org/wiki/Jasz_people
 		alan_culture = kindred
 		hungarian = positive
 	}		
+
+	culture_groups = {
+		carpathian_group
+	}
 }
 
 nakh_culture = {

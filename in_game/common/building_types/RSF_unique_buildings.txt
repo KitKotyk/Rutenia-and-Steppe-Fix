@@ -66,6 +66,9 @@ steppe_outpost = {
 	category = rgo_enhancement_category
 	
 	rural_settlement = yes
+	town = no
+	city = no
+
 	build_time = rural_build_time
 
 	country_potential = {
@@ -73,6 +76,7 @@ steppe_outpost = {
 	}
 	
 	location_potential = {
+		location_population_percentage < 0.2
 		OR = {
 			region = region:steppes_region
 			area = area:left_bank_ukraine_area
@@ -81,6 +85,7 @@ steppe_outpost = {
 			raw_material = goods:wheat
 			raw_material = goods:millet
 			raw_material = goods:fish
+			raw_material = goods:wild_game
 			raw_material = goods:salt
 			raw_material = goods:saltpeter
 		}
@@ -92,6 +97,7 @@ steppe_outpost = {
 				raw_material = goods:wheat
 				raw_material = goods:millet
 				raw_material = goods:fish
+				raw_material = goods:wild_game
 				raw_material = goods:salt
 				raw_material = goods:saltpeter
 			}

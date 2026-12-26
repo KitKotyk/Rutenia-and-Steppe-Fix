@@ -19,7 +19,7 @@ ruthenian_law_tradition = {
 ############################
 hardened_cavalry = {
 	age = age_2_renaissance
-	requires = unlock_heavy_cavalry_advance
+	requires = professional_armies_advance
 	icon = army_country_looting_advance
 	
 	potential = {
@@ -34,14 +34,14 @@ hardened_cavalry = {
 
 polesian_lumber = {
 	age = age_2_renaissance
-	requires = power_projection_advance_2
+	requires = rgo_size_advance_renaissance
 	icon = lumber_improvements_discovery
 
 	potential = {
 		culture = { has_culture_group = culture_group:belarusian_group }
 	}
 
-	global_lumber_output_modifier = 0.1
+	global_lumber_output_modifier = 0.2
 	
 	content_priority = 500
 	ai_weight = { add = 100 }
@@ -53,16 +53,15 @@ polesian_lumber = {
 ############################
 skaryna_printing = {
 	age = age_3_discovery
-	requires = improved_book_binding
+	requires = print_culture
 	icon = printing_press_advance
 
 	potential = {
 		culture = { has_culture_group = culture_group:belarusian_group }
 	}
 
-	global_nobles_max_literacy = 5
-	global_clergy_max_literacy = 5
-	global_burghers_max_literacy = 5
+	global_nobles_max_literacy = 2.5
+	global_burghers_max_literacy = 2.5
 	
 	content_priority = 700
 	ai_weight = { add = 100 }
@@ -74,7 +73,7 @@ skaryna_printing = {
 ############################
 volok_reform = {
 	age = age_4_reformation
-	requires = imperial_ambitions
+	requires = gov_reform_reformation_a
 	icon = debt_and_loans
 
 	potential = {
@@ -92,14 +91,14 @@ volok_reform = {
 ############################
 religious_dualism = {
 	age = age_5_absolutism
-	requires = increase_control_area_advance
+	requires = absolute_rulership
 	icon = a_tolerant_society
 
 	potential = {
 		culture = { has_culture_group = culture_group:belarusian_group }
 	}
 
-	tolerance_heretic = 2
+	tolerance_heretic = 3
 
 	content_priority = 300
 	ai_weight = { add = 10 }
@@ -110,14 +109,14 @@ religious_dualism = {
 ############################
 polesian_amber = {
 	age = age_6_revolutions
-	requires = rgo_size_advance_revolutions
+	requires = hot_blast_furnace
 	icon = milanese_tradition
 
 	potential = {
 		culture = { has_culture_group = culture_group:belarusian_group }
 	}
 
-	global_amber_output_modifier = 0.1
+	global_amber_output_modifier = 0.2
 
 	content_priority = 700
 	ai_weight = { add = 10 }
@@ -125,7 +124,7 @@ polesian_amber = {
 
 new_bread = {
 	age = age_6_revolutions
-	requires = peasants_rights_laws_advance
+	requires = rotherham_plough
 	icon = potato_production
 
 	potential = {

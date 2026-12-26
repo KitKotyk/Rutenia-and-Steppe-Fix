@@ -12,3 +12,7 @@ glh_golden_age_advance = {
 	nobles_estate_target_satisfaction = medium_permanent_target_satisfaction
 	global_estate_target_satisfaction = medium_permanent_target_satisfaction
 }
+
+TRY_INJECT:glh_tatar_traditions = {
+	army_light_cavalry_power = -0.1							# RSF changed: 0.2 -> 0.1
+}

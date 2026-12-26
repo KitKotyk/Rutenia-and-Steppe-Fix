@@ -19,6 +19,7 @@ russian_resiliance = {
 ############################
 the_mestnichestvo_advance = {
 	age = age_2_renaissance
+	requires = late_feudal_relations
 	icon = the_mestnichestvo_advance
 
 	potential = {
@@ -56,7 +57,7 @@ siberian_frontier = {
 ############################
 russian_artillery_yard = {
 	age = age_4_reformation
-	requires = recruitment_improvements_reformation
+	requires = artillery_institution_advance
 	icon = russian_artillery_yard
 
 	potential = {
@@ -75,6 +76,7 @@ russian_artillery_yard = {
 ############################
 table_of_ranks = {
 	age = age_5_absolutism
+	requires = absolute_rulership
 	icon = table_of_ranks
 
 	potential = {
@@ -93,6 +95,7 @@ table_of_ranks = {
 ############################
 russian_legitimization = {
 	age = age_6_revolutions
+	requires = government_size_revolutions
 	icon = russian_legitimization
 
 	potential = {

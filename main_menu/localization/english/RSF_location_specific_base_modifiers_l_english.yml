@@ -1,3 +1,7 @@
 ﻿l_english:
  STATIC_MODIFIER_NAME_chornobyl_forest: "Chornobyl Forest"
  STATIC_MODIFIER_DESC_chornobyl_forest: "The forests around Chornobyl are said to be unusually rich in game. Some claim the animals there grow faster and larger than elsewhere... Others simply refuse to explain why."
+
+ 
+ STATIC_MODIFIER_NAME_velykyi_luh: "Velykyi Luh"
+ STATIC_MODIFIER_DESC_velykyi_luh: "Protected by the mighty Dnieper and the vast wetlands, forests and waterways of Velykyi Luh, these lands offered both a natural refuge from invaders and abundant resources for the Zaporizhian Cossacks."

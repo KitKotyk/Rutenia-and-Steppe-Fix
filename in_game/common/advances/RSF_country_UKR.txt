@@ -19,7 +19,7 @@ flexible_loyalty = {
 ############################
 international_influences = {
 	age = age_2_renaissance
-	requires = power_projection_advance_2
+	requires = grant_privilege_cost_modifier_renaissance_advance
 	icon = international_influences
 	
 	potential = {
@@ -27,6 +27,7 @@ international_influences = {
 	}
 
 	tolerance_heretic = 1
+	tolerance_heathen = 1
 	non_rural_migration_attraction = 0.2
 
 	ai_weight = { add = 10 }
@@ -56,7 +57,7 @@ ruthenian_rural_buildings = {
 ############################
 reuniting_rus = {
 	age = age_4_reformation
-	requires = confessional_court
+	requires = gov_reform_reformation_a
 	icon = reuniting_rus
 
 	potential = {

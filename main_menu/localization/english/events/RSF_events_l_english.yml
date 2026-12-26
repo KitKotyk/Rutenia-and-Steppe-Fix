@@ -25,3 +25,11 @@
  RSF_flavor_UZB.1.desc: "As the Golden Horde fragmented, Abu'l-Hayir Khan rose to prominence among the Uzbek nobility. His growing influence helped lay the foundations for the Siberian Khanate, a confederation of nomadic peoples that would emerge as an independent power in Siberia and Desht-i-Kipchak."
  RSF_flavor_UZB.1.entry: "New dynasty takes power."
  RSF_flavor_UZB.1.a: "Long live the khan!"
+
+
+ # Ukrainian cultural events 
+ culture_ukrainian.1.title: "Wandering Kobzar"
+ culture_ukrainian.1.desc: "A wandering kobzar has arrived, bringing welcome news from across our lands. Travelling from town to town, these folk musicians carry not only songs and tales, but also news from distant places, spreading word of good tidings among our people and lifting their spirits."
+ culture_ukrainian.1.entry: "Wandering Kobzar spreads good news."
+ culture_ukrainian.1.a: "We are blessed!"
+ culture_ukrainian.1.b: "Heaven smiles upon us!"

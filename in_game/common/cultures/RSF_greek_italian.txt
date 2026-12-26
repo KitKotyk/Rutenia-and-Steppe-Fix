@@ -58,3 +58,17 @@ TRY_INJECT:ligurian = {
 		crimean = negative
 	}
 }
+
+TRY_INJECT:venetian = { 
+	opinions = {
+		dalmatian = positive
+		istroromanian = positive
+	}
+}
+
+TRY_INJECT:dalmatian = { 
+	opinions = {
+		venetian = positive
+		istroromanian = positive
+	}
+}

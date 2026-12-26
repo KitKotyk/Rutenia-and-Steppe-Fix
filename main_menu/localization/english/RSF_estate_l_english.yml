@@ -14,3 +14,6 @@
 
  chynsh_privilege: "Chynsh"
  chynsh_privilege_desc: "A customary land payment made by peasants and townsmen for the right to hold and use their plots. Usually fixed in money, the chynsh provides a predictable income to the landholder while allowing tenants greater freedom from direct labour obligations."
+
+ salt_mining_privilege: "Boyar Salt Mining Rights"
+ salt_mining_privilege_desc: "The salt springs of Halych land were a valuable source of wealth, supplying both local markets and the wider Ruthenian lands. By granting boyars hereditary rights to operate saltworks, the ruler secured their loyalty while encouraging the development of this lucrative trade."

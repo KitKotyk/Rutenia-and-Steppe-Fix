@@ -2,7 +2,7 @@
 # Infantry
 a_discovery_cossacks_advance = {
 	age = age_3_discovery
-	requires = unlock_early_arquebusiers_advance
+	requires = matchlock_gun
 
 	potential = {
 		culture = { has_culture_group = culture_group:ukrainian_group }
@@ -16,7 +16,7 @@ a_discovery_cossacks_advance = {
 
 a_reformation_cossacks_advance = {
 	age = age_4_reformation
-	requires = unlock_arquebusiers_advance
+	requires = flintlock_gun
 
 	potential = {
 		culture = { has_culture_group = culture_group:ukrainian_group }
@@ -30,7 +30,7 @@ a_reformation_cossacks_advance = {
 
 a_absolutism_cossacks_advance = {
 	age = age_5_absolutism
-	requires = unlock_musketeers_advance
+	requires = military_revolution_advance
 
 	potential = {
 		culture = { has_culture_group = culture_group:ukrainian_group }
@@ -44,7 +44,7 @@ a_absolutism_cossacks_advance = {
 
 a_revolutions_cossacks_advance = {
 	age = age_6_revolutions
-	requires = unlock_fusiliers_advance
+	requires = long_rifle
 
 	potential = {
 		culture = { has_culture_group = culture_group:ukrainian_group }
@@ -59,7 +59,7 @@ a_revolutions_cossacks_advance = {
 # Cavalry
 a_cossack_raiders_advance = {
 	age = age_3_discovery
-	requires = unlock_light_lancers_advance
+	requires = training_fields_advance
 
 	potential = {			# Ukrainian steppe cultures
 		OR = {
@@ -80,7 +80,7 @@ a_cossack_raiders_advance = {
 
 a_cossack_cavalry_advance = {
 	age = age_4_reformation
-	requires = unlock_pistoleers_advance
+	requires = flintlock_gun
 
 	potential = {
 		culture = { has_culture_group = culture_group:ukrainian_group }
@@ -97,9 +97,9 @@ a_cossack_cavalry_advance = {
 # Infantry
 a_opryshky_advance = {
 	age = age_4_reformation
-	requires = unlock_arquebusiers_advance
+	requires = flintlock_gun
 
-	potential = {			# Ukrainian Carpathian cultures
+	potential = {							# Ukrainian Carpathian cultures
 		OR = {
 			culture = culture:halychian_culture
 			culture = culture:rusyn_culture
@@ -116,7 +116,7 @@ a_opryshky_advance = {
 
 a_registered_cossacks_advance = {
 	age = age_4_reformation
-	requires = unlock_pikemen_advance
+	requires = barracks_advance
 
 	potential = {
 		OR = {
@@ -133,7 +133,7 @@ a_registered_cossacks_advance = {
 
 a_serdiuks_advance = {
 	age = age_4_reformation
-	requires = unlock_pikemen_advance
+	requires = barracks_advance
 
 	potential = {
 		OR = {
@@ -151,7 +151,7 @@ a_serdiuks_advance = {
 # Cavalry
 a_panzer_boyars_advance = {
 	age = age_4_reformation
-	requires = unlock_heavy_lancers_advance
+	requires = barracks_advance
 
 	potential = {			# Belarusian + Volhynian cultures
 		OR = {
@@ -172,7 +172,7 @@ a_panzer_boyars_advance = {
 
 a_kompaniytsi_advance = {
 	age = age_5_absolutism
-	requires = unlock_hussars_advance
+	requires = regimental_camp_advance
 
 	potential = {
 		OR = {
@@ -189,7 +189,7 @@ a_kompaniytsi_advance = {
 
 a_ukrainian_hussars_advance = {
 	age = age_6_revolutions
-	requires = unlock_light_dragoons_advance
+	requires = conscription_center_advance
 
 	potential = {
 		has_or_had_tag = UKR			# Ruthenia

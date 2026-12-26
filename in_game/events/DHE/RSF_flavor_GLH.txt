@@ -13,7 +13,7 @@ RSF_flavor_glh.1000 = {
 
 	dynamic_historical_event = {
 		tag = GLH
-		from = 1400.1.1
+		from = 1415.1.1
 		to = 1537.1.1
 		monthly_chance = 25
 	}
@@ -38,7 +38,7 @@ RSF_flavor_glh.1000 = {
 			AND = {
 				has_ruler = yes				
 				ruler ?= {
-					total_abilities <= 120 # 120
+					total_abilities <= 135 # 120
 				}
 			}
 			AND = {

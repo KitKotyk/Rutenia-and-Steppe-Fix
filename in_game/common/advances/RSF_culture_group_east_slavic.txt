@@ -3,7 +3,7 @@
 ############################
 veche_advance = {
 	age = age_1_traditions
-	government = republic
+	# government = republic				# RSF changed
 	requires = legalism_advance
 	icon = veche_advance
 
@@ -11,7 +11,8 @@ veche_advance = {
 		culture = { has_culture_group = culture_group:russian_group }
 	}
 	
-	unlock_heir_selection = veche_selection
+	unlock_heir_selection = veche_selection		# RSF comment: limited to republics in veche_selection
+	cultures_capacity = 1				# RSF added
 }
 
 
@@ -20,6 +21,7 @@ veche_advance = {
 ############################
 ostrog_advance = {
 	age = age_2_renaissance
+	requires = rgo_size_advance_renaissance
 
 	potential = {
 		culture = { has_culture_group = culture_group:russian_group }

@@ -1,0 +1,19 @@
+﻿# ----- UPDATED by Kotyk -----
+
+TRY_INJECT:horse_lords = {
+	army_light_cavalry_reinforce_cost_modifier = 0.03		# RSF changed: -0.33 -> -0.3
+	army_light_cavalry_maintenance_cost_modifier = 0.03		# RSF changed: -0.33 -> -0.3
+}
+
+TRY_INJECT:turco_mongol_tradition = {
+	cultures_capacity = 1									# RSF changed: 1 -> 2
+}
+
+TRY_INJECT:yams_of_the_great_khan = {
+	global_distance_from_capital_speed_propagation = 0.2	# RSF changed: 0.1 -> 0.3
+	flatland_proximity_impact = -0.5						# RSF added
+}
+
+TRY_INJECT:there_shall_be_no_grass = {
+	food_consumption_modifier = 0.20						# RSF changed: -0.2 -> 0
+}

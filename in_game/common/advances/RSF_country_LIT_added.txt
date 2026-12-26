@@ -15,7 +15,7 @@ tolerant_rule_advance = { 				# Lithuanian need some real starting buff
 	subject_loyalty = 5
 }
 
-lith_wilderness = { 					# Attrition in forests and marshes	
+lith_wilderness_advance = { 					# Attrition in forests and marshes	
 	age = age_1_traditions
 	requires = feudalism_advance
 	icon = alchemy_advance
@@ -28,4 +28,9 @@ lith_wilderness = { 					# Attrition in forests and marshes
 
 	content_priority = 950
 	ai_weight = { add = 20 }
+}
+
+TRY_INJECT:land_of_many_religions = {
+	tolerance_heretic = 2									# RSF changed: 1 -> 3
+	tolerance_heathen = 2									# RSF changed: 1 -> 3
 }

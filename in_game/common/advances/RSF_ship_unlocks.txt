@@ -3,7 +3,7 @@
 # Chaika
 n_chaika_advance = {
 	age = age_4_reformation
-	requires = unlock_chambered_cannon_advance
+	requires = assault_ability_reformation
 
 	potential = {
 		OR = {

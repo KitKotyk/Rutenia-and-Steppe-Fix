@@ -14,6 +14,7 @@ TRY_INJECT:istroromanian = {
 		moldovan = positive
 		transylvanian = positive
 		wallachian = positive
+		venetian = positive
 	}
 }
 
