@@ -678,7 +678,6 @@ TRY_REPLACE:chili = {
 			# climate = continental				# RSF changed
 			# climate = cold_semi_arid			# RSF changed
 			climate = hot_semi_arid
-			climate = hot_arid					# RSF added
 			# climate = subpolar				# RSF changed
 		}
 	}

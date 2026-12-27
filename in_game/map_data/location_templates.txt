@@ -1498,7 +1498,7 @@ nachod = { topography = hills vegetation = woods climate = continental religion 
 podebrady = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = czech raw_material = fish}
 litomerice = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = czech raw_material = wine}
 decin = { topography = hills vegetation = woods climate = continental religion = catholic culture = czech raw_material = millet}
-usti_nad_labem = { topography = flatland vegetation = forest climate = continental religion = catholic culture = czech raw_material = fur}
+usti_nad_labem = { topography = flatland vegetation = forest climate = continental religion = catholic culture = czech raw_material = fruit}
 plzen = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = czech raw_material = wheat}
 domazlice = { topography = flatland vegetation = woods climate = continental religion = catholic culture = czech raw_material = fur}
 klatovy = { topography = plateau vegetation = woods climate = continental religion = catholic culture = czech raw_material = goods_gold}
@@ -3808,7 +3808,7 @@ maleisiai = { topography = flatland vegetation = woods climate = continental rel
 rokiskis = { topography = flatland vegetation = woods climate = continental religion = romuva culture = aukstaitian raw_material = beeswax}
 utena = { topography = wetlands vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = wild_game}
 vilnius = { topography = flatland vegetation = farmland climate = continental religion = romuva culture = aukstaitian raw_material = millet}
-giedraiciai = { topography = flatland vegetation = woods climate = continental religion = romuva culture = aukstaitian raw_material = legumes}
+giedraiciai = { topography = flatland vegetation = woods climate = continental religion = romuva culture = aukstaitian raw_material = wheat}
 kernave = { topography = flatland vegetation = woods climate = continental religion = romuva culture = aukstaitian raw_material = fish}
 medininkai_vilna = { topography = flatland vegetation = forest climate = continental religion = romuva culture = aukstaitian raw_material = livestock}
 ciechanow = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = mazovian raw_material = millet}
@@ -4323,10 +4323,10 @@ karagol_mountains = { topography = mountain_wasteland vegetation = woods climate
 karasu_aras_mountains = { topography = mountain_wasteland vegetation = woods climate = arctic}
 van = { topography = hills vegetation = woods climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = wool}
 ahlat = { topography = hills vegetation = sparse climate = continental religion = miaphysite culture = armenian_culture raw_material = silk}
-bargiri = { topography = hills vegetation = woods climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = wool}
+bargiri = { topography = hills vegetation = woods climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = fish}
 ercis = { topography = plateau vegetation = sparse climate = continental religion = miaphysite culture = armenian_culture raw_material = livestock}
 hosap = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = livestock}
-tatvan = { topography = hills vegetation = sparse climate = continental religion = miaphysite culture = armenian_culture raw_material = livestock}
+tatvan = { topography = hills vegetation = sparse climate = continental religion = miaphysite culture = armenian_culture raw_material = fish}
 lake_van = { topography = high_lakes climate = cold_semi_arid}
 suphan_mountains = { topography = mountain_wasteland vegetation = woods climate = continental}
 ani = { topography = plateau vegetation = grasslands climate = continental religion = miaphysite culture = armenian_culture raw_material = wheat}
@@ -4335,7 +4335,7 @@ artashavan = { topography = hills vegetation = grasslands climate = continental 
 kumayri = { topography = plateau vegetation = grasslands climate = continental religion = miaphysite culture = armenian_culture raw_material = fruit}
 lesser_caucasus_mountains9 = { topography = mountain_wasteland vegetation = woods climate = arctic}
 gandzasar = { topography = mountains vegetation = forest climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = silver}
-goroz = { topography = hills vegetation = woods climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = livestock}
+goroz = { topography = hills vegetation = woods climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = millet}
 haterk = { topography = mountains vegetation = forest climate = continental religion = miaphysite culture = armenian_culture raw_material = lead}
 kashatagh = { topography = mountains vegetation = sparse climate = continental religion = miaphysite culture = armenian_culture raw_material = livestock}
 shusha = { topography = hills vegetation = woods climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = wool}
@@ -4467,7 +4467,7 @@ lake_sarisu = { topography = lakes climate = cold_semi_arid}
 lesser_caucasus_mountains6 = { topography = mountain_wasteland vegetation = sparse climate = cold_semi_arid}
 baku = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = sand natural_harbor_suitability = 0.75}
 javad = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = livestock}
-mahmudabad = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = legumes natural_harbor_suitability = 0.00}
+mahmudabad = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = fish natural_harbor_suitability = 0.00}
 maraza = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = wool natural_harbor_suitability = 0.00}
 qobustan = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = cotton natural_harbor_suitability = 0.00}
 shamakhi = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = silk}
@@ -6502,7 +6502,7 @@ sarakhs = { topography = flatland vegetation = grasslands climate = cold_semi_ar
 torbat_e_jam = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = turkmen_culture raw_material = silk}
 bakharz = { topography = mountains vegetation = desert climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = livestock}
 fariman = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = wool}
-mashhad_rizeh = { topography = plateau vegetation = desert climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = fruit}
+mashhad_rizeh = { topography = plateau vegetation = desert climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = millet}
 salehabad = { topography = hills vegetation = sparse climate = cold_semi_arid religion = sunni culture = turkmen_culture raw_material = beeswax}
 tamdy = { topography = flatland vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = millet}
 akkesene = { topography = flatland vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = livestock}
@@ -7870,7 +7870,7 @@ jannaba = { topography = flatland vegetation = desert climate = hot_semi_arid re
 nurabad = { topography = hills vegetation = sparse climate = hot_semi_arid religion = shia culture = lur_culture raw_material = wool}
 shiraz = { topography = plateau vegetation = farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 abadeh_tashk = { topography = hills vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
-kherameh = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wheat}
+kherameh = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = millet}
 neyriz = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = iron}
 sarvestan = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 zarqan = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
@@ -8156,7 +8156,7 @@ dasht_khaf2 = { topography = hills vegetation = desert climate = hot_semi_arid}
 tabas_al_tamr = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 dastgerdan = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = camels}
 jondaq = { topography = hills vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
-korit = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
+korit = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = millet}
 ribat_ushturan = { topography = hills vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wild_game}
 saghand = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 anarak_jondaq_corridor = { topography = hills vegetation = desert climate = cold_semi_arid}
@@ -12340,7 +12340,7 @@ altay_forest_wasteland_3 = { topography = flatland_wasteland vegetation = forest
 minusinsk = { topography = flatland vegetation = forest climate = continental religion = tengri culture = khakas_culture raw_material = lumber}
 shushenskoye = { topography = mountains vegetation = forest climate = continental religion = tengri culture = khakas_culture raw_material = iron}
 beya = { topography = flatland vegetation = forest climate = cold_semi_arid religion = tengri culture = khakas_culture raw_material = fur}
-abakasnk = { topography = hills vegetation = forest climate = cold_semi_arid religion = tengri culture = khakas_culture raw_material = lumber}
+abakasnk = { topography = hills vegetation = forest climate = cold_semi_arid religion = tengri culture = khakas_culture raw_material = millet}
 idrinskoye = { topography = flatland vegetation = forest climate = subpolar religion = tengri culture = khakas_culture raw_material = wild_game}
 novosyolovo = { topography = flatland vegetation = forest climate = subpolar religion = shamanism culture = selkup_culture raw_material = fur}
 nazarovo = { topography = flatland vegetation = forest climate = subpolar religion = tengri culture = ket_culture raw_material = fruit}

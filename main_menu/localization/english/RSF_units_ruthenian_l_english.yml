@@ -18,16 +18,22 @@
  a_revolutions_cossacks_desc: "$a_discovery_cossacks_desc$"
 
  # Infantry units
+ a_early_opryshky: "Early Opryshky"
+ a_early_opryshky_desc: "From the 16th to 19th centuries, Opryshky were mountain partisans and outlaws of the Carpathians. Moving through forests and mountain passes, they fought landlords and authorities and became a lasting symbol of resistance in the Ruthenian highlands."
  a_opryshky: "Opryshky"
- a_opryshky_desc: "From the 16th to 19th centuries, Opryshky were mountain partisans and outlaws of the Carpathians. Moving through forests and mountain passes, they fought landlords and authorities and became a lasting symbol of resistance in the Ruthenian highlands."
+ a_opryshky_desc: "$a_early_opryshky_desc$"
  a_registered_cossacks: "Registered Cossacks"
  a_registered_cossacks_desc: "$a_discovery_cossacks_desc$"
  a_serdiuks: "Serdiuk Infantry"
- a_serdiuks_desc: "Since the 17th century, serdiuky formed the professional infantry of the Cossack Hetmanate. Maintained directly by the Hetmans, these disciplined troops served as a reliable force alongside the registered Cossack regiments."
+ a_serdiuks_desc: "Since the 17th century, serdiuks formed the professional infantry of the Cossack Hetmanate. Maintained directly by the Hetmans, these disciplined troops served as a reliable force alongside the registered Cossack regiments."
+ a_late_serdiuks: "Late Serdiuk Infantry"
+ a_late_serdiuks_desc: "$a_serdiuks_desc$"
  
  # Cavalry units
  a_cossack_raiders: "Cossack Raiders"
  a_cossack_raiders_desc: "$a_discovery_cossacks_desc$"
+ a_early_cossack_cavalry: "Early Cossack Cavalry"
+ a_early_cossack_cavalry_desc: "$a_discovery_cossacks_desc$"
  a_cossack_cavalry: "Cossack Cavalry"
  a_cossack_cavalry_desc: "$a_discovery_cossacks_desc$"
  a_panzer_boyars: "Panzer Boyars"

@@ -2,7 +2,7 @@
 # Infantry
 a_discovery_cossacks_advance = {
 	age = age_3_discovery
-	requires = matchlock_gun
+	requires = unlock_early_arquebusiers_advance
 
 	potential = {
 		culture = { has_culture_group = culture_group:ukrainian_group }
@@ -59,7 +59,7 @@ a_revolutions_cossacks_advance = {
 # Cavalry
 a_cossack_raiders_advance = {
 	age = age_3_discovery
-	requires = training_fields_advance
+	requires = unlock_light_lancers_advance
 
 	potential = {			# Ukrainian steppe cultures
 		OR = {
@@ -78,9 +78,23 @@ a_cossack_raiders_advance = {
 	ai_weight = { add = 20 }
 }
 
-a_cossack_cavalry_advance = {
+a_early_cossack_cavalry_advance = {
 	age = age_4_reformation
 	requires = flintlock_gun
+
+	potential = {
+		culture = { has_culture_group = culture_group:ukrainian_group }
+	}
+
+	unlock_unit = a_early_cossack_cavalry
+
+	content_priority = 1000
+	ai_weight = { add = 20 }
+}
+
+a_cossack_cavalry_advance = {
+	age = age_5_absolutism
+	requires = regimental_camp_advance
 
 	potential = {
 		culture = { has_culture_group = culture_group:ukrainian_group }
@@ -95,9 +109,28 @@ a_cossack_cavalry_advance = {
 
 # HISTORICAL UNITS
 # Infantry
-a_opryshky_advance = {
+a_early_opryshky_advance = {
 	age = age_4_reformation
-	requires = flintlock_gun
+	requires = unlock_arquebusiers_advance
+
+	potential = {							# Ukrainian Carpathian cultures
+		OR = {
+			culture = culture:halychian_culture
+			culture = culture:rusyn_culture
+			culture = { merged_culture_group_contains_culture = culture:halychian_culture }
+			culture = { merged_culture_group_contains_culture = culture:rusyn_culture }
+		}
+	}
+
+	unlock_unit = a_early_opryshky
+
+	content_priority = 1000
+	ai_weight = { add = 20 }
+}
+
+a_opryshky_advance = {
+	age = age_5_absolutism
+	requires = regimental_camp_advance
 
 	potential = {							# Ukrainian Carpathian cultures
 		OR = {
@@ -143,6 +176,23 @@ a_serdiuks_advance = {
 	}
 
 	unlock_unit = a_serdiuks
+	
+	content_priority = 1000
+	ai_weight = { add = 20 }
+}
+
+a_late_serdiuks_advance = {
+	age = age_5_absolutism
+	requires = regimental_camp_advance
+
+	potential = {
+		OR = {
+			has_or_had_tag = HTM			# Hetmanate
+			has_or_had_tag = ZAZ			# Zaporizhian host
+		}
+	}
+
+	unlock_unit = a_late_serdiuks
 	
 	content_priority = 1000
 	ai_weight = { add = 20 }

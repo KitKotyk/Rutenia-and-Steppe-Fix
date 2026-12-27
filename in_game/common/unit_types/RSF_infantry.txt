@@ -75,10 +75,35 @@ a_revolutions_cossacks = {
 
 # Opryshky (Carpathian mountain guerillas) – https://en.wikipedia.org/wiki/Opryshky
 # Unique for Ukrainian mountain cultures (Halychian, Carpathorusyn)
-a_opryshky = {				
+a_early_opryshky = {				
 	copy_from = a_age_4_reformation_light_infantry
 	is_special = yes	
-	upgrades_to = a_hunters
+	upgrades_to = a_opryshky
+	buildable = yes
+
+	initiative = 2
+	
+	combat = {
+		woods = 0.1
+		forest = 0.1
+		hills = 0.1
+		mountains = 0.1
+	}
+
+	impact = {
+		woods = -0.1
+		forest = -0.1
+		hills = -0.1
+		mountains = -0.1
+	}
+	
+	gfx_tags = { light_tag musket_tag }
+}
+
+a_opryshky = {				
+	copy_from = a_age_5_absolutism_light_infantry
+	is_special = yes	
+	upgrades_to = a_sharpshooters
 	buildable = yes
 
 	initiative = 2
@@ -123,7 +148,18 @@ a_registered_cossacks = {
 a_serdiuks = {	
 	copy_from = a_age_4_reformation_heavy_infantry
 	is_special = yes
-	upgrades_to = a_musketeers	
+	upgrades_to = a_late_serdiuks	
+	buildable = yes
+	
+	strength_damage_done = 0.1
+
+	gfx_tags = { medium_tag musket_tag }
+}
+
+a_late_serdiuks = {	
+	copy_from = a_age_5_absolutism_heavy_infantry
+	is_special = yes
+	upgrades_to = a_grenadiers	
 	buildable = yes
 	
 	strength_damage_done = 0.1

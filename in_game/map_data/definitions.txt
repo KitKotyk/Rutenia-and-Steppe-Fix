@@ -1567,16 +1567,16 @@
 			}
 			yedisan_area = {
 				khadjibey_province = { khadjibey teligol kuyanlik ananiv iagorlic khadzhibey_liman kuialnyk_liman}
-				boh_province = { dashev balikley aqmecit_prybuzhzhya argamakli_sarai harbuzynka }
+				boh_province = { dashev balikley aqmecit_prybuzhzhya harbuzynka }
 				oleshia_province = { oleshia tavan aslan_horod ordu_bazar vithold_hammami }
-				ingul_province = { ingul yelanets bashtanka bereznehuvate }	
+				yelanets_province = { yelanets bashtanka bereznehuvate argamakli_sarai }
 			}
 			zaporizhzhia_area = {
-				zaporizhzhia_province = { kichkas rozdory hryshyne pavlohrad ternivka }
-				kodak_province = { kodak petrove myshuryn_rih }
+				zaporizhzhia_province = { kichkas rozdory hryshyne pavlohrad oleksandrivka }
+				kodak_province = { kodak petrove myshuryn_rih ingul }
 				karlivka_province = { karlivka berestyn samarchyk oril }
 				great_meadow_province = { sofiivka kryvyi_rih tomakivka mykytyn_rih velyka_oleksandrivka }
-				torets_province = { barvinkove sloviansk adalaga }
+				torets_province = { barvinkove sloviansk adalaga ternivka }
 			}
 			kursk_area = { not_eligible_for_dynamic_country_name = yes 
 				kursk_province = { not_eligible_for_dynamic_country_name = yes kursk opalkova manturovo_kursk troitskoye_na_shchigrakh }
@@ -1606,7 +1606,7 @@
 				kalmius_province = { taganrog shyrokyne vasylivka }
 				qalancak_province = { qalancaq rohat_kermen enice velyka_lepetykha kyrylivka }
 				haichul_province = { huliaipole velyka_novosilka domakha }
-				bakhmut_province = { bakhmut lysychansk posad oleksandrivka }
+				bakhmut_province = { bakhmut lysychansk posad }
 			}
 			azov_area = {
 				azov_province = { azok shcherbinovka balzimachi kanevskaya starominskaya }

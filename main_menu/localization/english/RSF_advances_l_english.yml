@@ -159,6 +159,9 @@
  a_revolutions_cossacks_advance: "$a_revolutions_cossacks$"
  a_revolutions_cossacks_advance_desc: "$a_revolutions_cossacks_desc$"
 
+ a_early_opryshky_advance: "$a_opryshky$"
+ a_early_opryshky_advance_desc: "$a_opryshky_desc$"
+ 
  a_opryshky_advance: "$a_opryshky$"
  a_opryshky_advance_desc: "$a_opryshky_desc$"
  
@@ -167,9 +170,15 @@
 
  a_serdiuks_advance: "$a_serdiuks$"
  a_serdiuks_advance_desc: "$a_serdiuks_desc$"
+
+ a_late_serdiuks_advance: "$a_serdiuks$"
+ a_late_serdiuks_advance_desc: "$a_serdiuks_desc$"
  
  a_cossack_raiders_advance: "$a_cossack_raiders$"
  a_cossack_raiders_advance_desc: "$a_cossack_raiders_desc$"
+
+ a_early_cossack_cavalry_advance: "$a_cossack_cavalry$"
+ a_early_cossack_cavalry_advance_desc: "$a_cossack_cavalry_desc$"
 
  a_cossack_cavalry_advance: "$a_cossack_cavalry$"
  a_cossack_cavalry_advance_desc: "$a_cossack_cavalry_desc$"
